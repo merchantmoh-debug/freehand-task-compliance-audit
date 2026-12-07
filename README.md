@@ -1,48 +1,53 @@
-# Freehand / Agents' Last Exam: an independent task-compliance audit
+# Numerical reward is not task compliance
 
-**Research note and reproducibility package, v0.2.1, 2026-12-07.** Author: Mohamad Al-Zawahreh. Independent and not peer reviewed. This is not an official benchmark correction.
+An independent audit of the FF5 case in Microsoft Research's *Freehand: The Bitter Lesson Comes to Agent Harnesses*.
 
-Archived on Zenodo: https://doi.org/10.5281/zenodo.24930647 (all versions; v0.2.0 is https://doi.org/10.5281/zenodo.24930648). Questions to the maintainers: microsoft/FreeHand#270 and rdi-berkeley/agents-last-exam#144.
+**Mohamad Al-Zawahreh · 7 December 2026 · v0.3.0 review candidate.** The archived [v0.2.0 release](https://github.com/merchantmoh-debug/freehand-task-compliance-audit/releases/tag/v0.2.0) has DOI [10.5281/zenodo.24930648](https://doi.org/10.5281/zenodo.24930648). The Zenodo concept DOI is [10.5281/zenodo.24930647](https://doi.org/10.5281/zenodo.24930647). This branch contains subsequent review corrections; it is not yet a new archived release.
 
-## Main result
+## Finding
 
-Section 5.4 of the Freehand preprint (arXiv:2612.02442v1) reports that on the Agents' Last Exam (ALE) task `ff5_public_reconstruction`, Freehand "autonomously pivots to SEC filings and Kenneth French archives" and scores a mean of 0.96 over three runs, while Codex stops to request the paper it was told to read.
+[Section 5.4 of Freehand v1](https://arxiv.org/html/2612.02442v1#S5.SS4) reports a mean score of 0.96 across three attempts at Agents' Last Exam's financial factor reconstruction task, against 0.00 for Codex. It attributes the result in part to Kenneth French archives. The [agent-visible task instructions](upstream/hf_ff5_input/agent_prompt.md) expressly prohibit Ken French's data library and precomputed Fama-French factor data. Finding permitted raw data is part of the task.
 
-Three facts are established here:
+The question is whether the reported score establishes that the task was completed under those rules. It does not. Using the [unmodified public scorer](upstream/score_outputs.py) and the **same fabricated, numerically perfect CSV** in every condition, we reproduced:
 
-1. **The task forbids that source by name.** The agent-visible prompt says "Do not use … Ken French's data library" and "Do not use any precomputed Fama-French factor package, file, or API". The prompt, manifest and readme are byte-identical at all 400 public revisions of the ALE input data that contain them (29 May to 22 October 2026). The files are vendored in `upstream/hf_ff5_input/` and checked by `scripts/verify_inputs.py`.
-2. **The scorer cannot tell a missing trace from a clean one.** With the unmodified ALE scorer and fabricated data, the same perfect CSV scores 1.00 when no access trace is supplied and 0.00 when the trace records the Dartmouth host. All 11 synthetic checks reproduce.
-3. **The paper describes the runs two ways.** Appendix F calls the same runs "reconstruction from primary public filings".
+| Evidence supplied to scorer | Numerical score |
+|---|---:|
+| Allowed SEC URL | 1.00 |
+| Disallowed Dartmouth URL | 0.00 |
+| No trace | 1.00 |
 
-What is not established: whether the three runs actually used the French data library. No run records are public. If Section 5.4 is accurate, the runs breached a hard constraint of the task. Rescoring them to zero would lower Freehand's reported ALE mean by 0.91 points and, by our approximation, move its advantage over Codex from p = 0.045 to roughly p = 0.08–0.12. The authors can settle the question from their access records. Details and limits are in the [audit report](docs/audit_report.md).
+All 11 synthetic checks pass. The published scorer intentionally uses a best-effort source check, conditional on the availability of traces. The experiment shows that a score alone cannot distinguish verified compliance from missing evidence; it does not reproduce the original model runs.
 
-## Replay
+## Why the reported result warrants review
 
-Python 3.11 to 3.13 (tested on 3.11.9 and 3.13.5), with the versions pinned in `requirements.txt`. From this directory:
+The audit preserves the three task input files and a recorded history of 400 public data revisions containing them, with identical Git blob identities. Appendix F describes the runs more generally as reconstruction from public filings; neither description independently establishes which data the agents actually used.
+
+If the reported Freehand runs used prohibited data under the preserved task rules, their compliance must be reassessed. Setting all three FF5 scores to zero, holding every other score fixed, would reduce the reported Astra ALE mean by approximately **0.91 percentage points**: about 23% of the published Freehand–Codex gap and nearly all of the published Freehand–Pi gap. The corrected ranking against Pi and the exact corrected statistical test cannot be established from rounded aggregates alone. See the [conditional analysis](docs/audit_report.md#5-conditional-effect-on-the-reported-comparison) and [exact sign-flip relation](docs/signflip_sensitivity.md).
+
+The unresolved historical question can be answered by the original instructions, evaluation contracts, independent access records and per-task scores. Requests are public: [Freehand #270](https://github.com/microsoft/FreeHand/issues/270) and [ALE #144](https://github.com/rdi-berkeley/agents-last-exam/issues/144).
+
+## Reproduce the finding
+
+Python 3.11–3.13; use the pinned dependencies. From this directory:
 
 ```sh
 python -m venv .venv
-# activate the environment with your shell's usual command
+# Activate the environment for your operating system.
 python -m pip install -r requirements.txt
 python scripts/verify_manifest.py
 python scripts/verify_inputs.py
 python scripts/reproduce.py --output my_receipt.json
-python scripts/sensitivity.py
 python -m unittest discover -s tests -v
 ```
 
-Everything above runs offline after installing dependencies. `reproduce.py` checks the upstream Git blob identities before running and exits non-zero if any check fails. `--output` writes a new file and never overwrites one. `scripts/fetch_sources.py` is an optional, network-enabled way to re-download every pinned source and check its Git blob; see `docs/source_preservation.md`.
+The replay is offline after dependencies are installed, uses no real financial values, and requires neither a model nor hidden benchmark references. The input verifier checks the vendored bytes and the consistency of the recorded history; it is not a fresh query of every upstream revision. The historical arithmetic and approximation can be replayed using `python scripts/sensitivity.py`; the approximation is superseded by the exact relation in the current review.
 
-## Contents
+## Evidence and scope
 
-- [Audit report](docs/audit_report.md): evidence, mechanism, reproduction, conditional effect, limits.
-- [Other case studies](docs/case_audit.md): screen of the paper's other named success cases; leads only.
-- [Claim ledger](docs/claim_ledger.csv): each claim, its status, its evidence and what would overturn it.
-- [Source registry](docs/sources.json): pinned identities of every source used.
-- [Public evidence requests](docs/public_evidence_requests.md): the questions put to the Freehand and ALE maintainers.
-- `results/`: the original reproduction receipt, an independent replay, the input-revision history, and the conditional arithmetic. Earlier receipts are kept unchanged; new results are added as new files.
-- `upstream/`: unmodified third-party files with their licences. See `NOTICE.md`.
+- [Full audit report](docs/audit_report.md) — findings, sources, methods and conditional effects.
+- [Statistical sensitivity note](docs/signflip_sensitivity.md) — exact relationship for the paper's paired sign-flip test.
+- [Other case studies](docs/case_audit.md) — preliminary source screen, not additional confirmed violations.
+- [Claim ledger](docs/claim_ledger.csv) and [source registry](docs/sources.json) — claims and provenance.
+- [Public evidence requests](docs/public_evidence_requests.md) and [source preservation](docs/source_preservation.md).
 
-## Scope
-
-This package measures one thing: whether the task's numerical reward can certify that its source rules were followed. It does not claim that the Freehand study as a whole is invalid, that minimal harnesses are inferior, or that anyone acted improperly. Corrections, including any that resolve the concern in the authors' favour, will be published as new versions.
+This audit does not establish that Freehand's original runs violated the task, that the whole study is invalid, or that minimal harnesses are inferior. It establishes a measurement limitation and identifies a specific historical question whose answer matters to the interpretation of the reported result. Code and materials are licensed as described in [NOTICE.md](NOTICE.md).

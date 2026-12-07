@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.0, 2026-12-07 (review candidate; not yet archived)
+
+- Reworked the public entry point to lead with the reproduced scorer result and link directly to evidence.
+- Distinguished the paper's different source descriptions from a demonstrated historical violation, and recorded the precise limits of the offline revision survey.
+- Superseded the earlier normal-approximation p-values with a proved conditional sign-flip relationship and exact finite tests. The conditional mean reduction is unchanged; no original run was rescored.
+- Clarified independent source and content-provenance enforcement in the proposed follow-up.
+- Preserved v0.2.0 and its Zenodo archive; the new version requires a separate release and archive.
+
 ## 0.2.1, 2026-12-07 (metadata only)
 
 - Added the Zenodo DOIs (all versions 10.5281/zenodo.24930647; v0.2.0 10.5281/zenodo.24930648) to `README.md` and `CITATION.cff`.

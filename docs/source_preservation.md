@@ -6,7 +6,7 @@ The package contains every source needed for offline replay, each pinned by Git 
 - the ALE licence files from the same commit, in `upstream/LICENSES/`;
 - the three agent-visible FF5 input files from the ALE Hugging Face dataset at revision `e9a2674a…`, in `upstream/hf_ff5_input/`.
 
-`results/hf_ff5_input_history.json` records the blob identity of those three files at every dataset commit that contains them (400 commits, 29 May to 22 October 2026). It was built from the Hugging Face `paths-info` API on 2026-12-07. One set of identities appears throughout, so the unknown historical data revision of the Freehand runs does not change what the agent was told.
+`results/hf_ff5_input_history.json` records a survey of 400 dataset revisions containing the three files (29 May to 22 October 2026). It was built from the Hugging Face `paths-info` API on 2026-12-07. The recorded identities are identical throughout. Offline replay validates the archived history's consistency and the pinned input bytes; it does not independently establish upstream history completeness or what instructions were delivered to Freehand.
 
 The Freehand paper is cited by its versioned URL, https://arxiv.org/abs/2612.02442v1, and not redistributed. A copy downloaded on 2026-12-07 had SHA-256 `fae3142460044d19e8d57817cf93eb01a8ffaf31cba3cb2b051c286239d3c68c` (1,941,227 bytes).
 

@@ -1,9 +1,8 @@
 cff-version: 1.2.0
-message: "If you use this package, please cite it as below."
+message: "Cite the exact archived version or the repository commit used. The v0.3.0 candidate has not yet been archived."
 title: "Numerical Reward Is Not Task Compliance: An Independent Audit of the Freehand FF5 Case"
 type: software
-version: 0.2.1
-doi: 10.5281/zenodo.24930647
+version: 0.3.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24930647
@@ -11,7 +10,6 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24930648
     description: "Version 0.2.0"
-date-released: 2026-12-07
 authors:
   - family-names: Al-Zawahreh
     given-names: Mohamad
@@ -29,6 +27,23 @@ references:
     authors:
       - family-names: Zeng
         given-names: Zezi
-      - name: "et al."
+      - family-names: Zhao
+        given-names: Yuke
+      - family-names: Tian
+        given-names: Muzhao
+      - family-names: Yang
+        given-names: Yifan
+      - family-names: Dai
+        given-names: Qi
+      - family-names: Liu
+        given-names: Bei
+      - family-names: Qiu
+        given-names: Kai
+      - family-names: Zhuang
+        given-names: Bohan
+      - family-names: Zhu
+        given-names: Jihua
+      - family-names: Luo
+        given-names: Chong
     url: "https://arxiv.org/abs/2612.02442v1"
     year: 2026

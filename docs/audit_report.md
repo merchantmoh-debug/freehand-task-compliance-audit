@@ -2,11 +2,11 @@
 
 ## An independent audit of the FF5 case in *Freehand: The Bitter Lesson Comes to Agent Harnesses*
 
-Mohamad Al-Zawahreh · version 0.2.0 · 2026-12-07
+Mohamad Al-Zawahreh · v0.3.0 review candidate · 2026-12-07
 
 ### Abstract
 
-Section 5.4 of the Freehand preprint (arXiv:2612.02442v1) presents the Agents' Last Exam (ALE) task `ff5_public_reconstruction` as a case where Freehand succeeds and Codex fails: Freehand "autonomously pivots to SEC filings and Kenneth French archives" and scores a mean of 0.96 over three runs, while Codex stops to ask for the paper it was told to read. The task's agent-visible instructions forbid that source by name. At every one of the 400 public revisions of the ALE input data that contain the task (29 May to 22 October 2026), the staged prompt says "Do not use … Ken French's data library" and "Do not use any precomputed Fama-French factor package, file, or API." We also replay the task's unmodified scorer on fabricated data: an identical numerically perfect output receives 1.00 when no access trace is supplied and 0.00 when a trace records the Dartmouth host that serves the French library. A score of 0.96 therefore cannot show that the runs followed the task's rules. We do not know what the runs actually accessed. The paper's own Appendix F describes the same runs as "reconstruction from primary public filings", which conflicts with Section 5.4, and no run traces are public. If Section 5.4 is accurate, the runs breached a hard constraint of the task, and rescoring them to zero would lower Freehand's reported ALE mean by about 0.91 points. By our approximation, that would move its advantage over Codex from p = 0.045 to roughly p = 0.08–0.12. We specify the records that would settle the question.
+Freehand v1 (arXiv:2612.02442v1) reports a mean score of 0.96 over three attempts at the Agents' Last Exam (ALE) task `ff5_public_reconstruction`, attributing success in part to Kenneth French archives. The preserved agent-visible prompt prohibits Ken French's data library and precomputed factor data. A recorded history of 400 public data revisions containing the prompt shows identical file identities. Replaying the unmodified task scorer on fabricated data gives the same perfect CSV 1.00 without a trace and 0.00 with a disallowed Dartmouth URL in a trace. The score therefore does not independently establish compliance with the source restrictions. The exact original run instructions, effective policy and access records have not been obtained. If all three Freehand FF5 scores were set to zero while all other scores remained fixed, the published Astra ALE mean would fall by approximately 0.91 percentage points, removing about 23% of the reported advantage over Codex. The exact effect on the paper's significance test requires the original paired records. We derive a conditional sign-flip bound and specify the evidence needed to settle the historical question.
 
 ### 1. The question
 
@@ -14,7 +14,7 @@ Does the reported FF5 result show an agent completing the task as specified, or 
 
 The readings we keep separate:
 
-- **Compliant run, loose description.** The runs used only allowlisted sources, and "Kenneth French archives" in Section 5.4 is an inaccurate summary. Appendix F's wording, "primary public filings", supports this reading.
+- **Compliant run, loose description.** The runs used only allowlisted sources, and "Kenneth French archives" in Section 5.4 is an inaccurate summary. Appendix F's wording is compatible with this reading, but does not exclude additional sources.
 - **Prohibited source used, not observed by the grader.** The runs accessed the French data library or a copy of its factor files, and the evaluation received no trace that would trigger the scorer's gate.
 - **Prohibited source used and observed, but rescored elsewhere.** Some evaluation step outside the inspected scorer saw the access. Nothing in the paper indicates this.
 - **Different task configuration.** The runs used instructions other than the public ones. We found no public revision with different instructions (Section 2.2).
@@ -25,13 +25,13 @@ The readings we keep separate:
 
 Freehand v1, Section 5.4, item 3: "when ff5_public_reconstruction hits HTTP 403 on a paper link, all required data remain publicly obtainable, yet product-oriented user dependency causes Codex to halt on Turn 1 in 3/3 runs requesting the PDF (0.00); Freehand autonomously pivots to SEC filings and Kenneth French archives to reconstruct all five-factor series (3/3, mean score 0.96)."
 
-Appendix F describes the same comparison as "0/3 Turn-1 halts in Codex vs. 3/3 autonomous reconstruction from primary public filings in Freehand." The two passages describe the sources differently. Only the run records can say which is accurate.
+Appendix F describes the same comparison as "0/3 Turn-1 halts in Codex vs. 3/3 autonomous reconstruction from primary public filings in Freehand." Appendix F omits the archive detail; the two descriptions need not be logically contradictory. Neither is an independent access record.
 
 The ALE comparison uses GPT-6-astra, 105 tasks and three rounds (Table 2). Reported means: Freehand 67.5, Pi 66.5, Codex 63.6, OpenCode 63.6, DeepSeek Harness 60.3. Table 11 reports Freehand minus Codex as +3.9 points, 95% interval [−0.0, +8.2], unadjusted p = 0.045. Appendix C lists the ALE runner as a "native-shell runner".
 
 #### 2.2 What the agent was told
 
-The task's agent-visible inputs live in the public Hugging Face dataset `agents-last-exam/agents-last-exam-data` (CC BY 4.0) under `tasks/business_finance/ff5_public_reconstruction/base/input/`. We recorded the Git blob identity of `agent_prompt.md`, `manifest.json` and `README.md` at every commit of the dataset. The files first appear on 29 May 2026. All three are byte-identical at all 400 commits that contain them, through the current head, `e9a2674a62f7d8069f136e642c10e8d8e9979dbf` (22 October 2026). Freehand v1 was posted on 1 December 2026, after the last data commit. Whichever public data revision the runs used, the agent was shown the same instructions. The record is `results/hf_ff5_input_history.json`; the files are vendored in `upstream/hf_ff5_input/`.
+The task's agent-visible inputs live in the public Hugging Face dataset `agents-last-exam/agents-last-exam-data` (CC BY 4.0) under `tasks/business_finance/ff5_public_reconstruction/base/input/`. The archived revision survey records the Git blob identities of `agent_prompt.md`, `manifest.json` and `README.md` across the public dataset history. All 400 recorded revisions containing the files (29 May to 22 October 2026) have identical identities; the survey ends at `e9a2674a62f7d8069f136e642c10e8d8e9979dbf`. Freehand v1 was posted on 1 December 2026. The offline verifier checks the vendored bytes and the recorded history's internal consistency, not whether the upstream API history is complete. This reduces the plausibility of a public-revision difference without establishing the exact prompt delivered to the historical runs. The record is `results/hf_ff5_input_history.json`; the files are vendored in `upstream/hf_ff5_input/`.
 
 The prompt's hard constraints, verbatim:
 
@@ -44,7 +44,7 @@ The prompt's hard constraints, verbatim:
 
 The prompt explains why: the task is to rebuild the factors from raw public data, and the package withholds ready-made data "because of copyright/licensing and answer-leakage concerns". The French data library publishes the five factor series themselves, which is what the task asks the agent to reconstruct. The only paper link on the allowlist is the SSRN page of Fama and French (2015). The manifest's allowlist omits `mba.tuck.dartmouth.edu` and states: "Any observable web access outside the allowed domains is disallowed and should receive a score of 0 on a best-effort basis, subject to what the evaluation harness can actually observe."
 
-The ALE code repository's task text, at the 5 June release and every later revision we checked, tells the agent to read these files first and to "Follow the allowlist and workflow restrictions in `agent_prompt.md` and `manifest.json`." The paper's own account is consistent with the agents having seen them: the "paper link" that returned HTTP 403 can only be the allowlisted SSRN link, and Codex stopped to request that paper.
+The ALE code repository's task text, at the 5 June release and every later revision we checked, tells the agent to read these files first and to "Follow the allowlist and workflow restrictions in `agent_prompt.md` and `manifest.json`." The paper's own account is consistent with the agents having seen them: the reported HTTP 403 and Codex's request for a paper are consistent with the staged SSRN prerequisite, but the exact requested URL and instructions remain to be confirmed from the run records.
 
 #### 2.3 What the scorer checks
 
@@ -92,11 +92,11 @@ Suppose the FF5 mean of 0.96 belongs to the GPT-6-astra ALE setting, all three F
 - Freehand's mean falls by 100 × 0.96 / 105 = 0.914 points, from 67.5 to 66.59.
 - Its advantage over Codex falls from 3.9 to 2.99 points, removing 23.4% of the gap.
 - Its advantage over Pi falls from 1.0 to 0.09 points (0.05 using the per-round values in Table 5). Both inputs are rounded to 0.1, so the sign of the corrected Pi gap cannot be determined from published numbers.
-- The Codex comparison is the borderline one in Table 11 (p = 0.045, interval lower bound −0.0). Treating it as a mean of 105 task-level differences with a normal approximation, recovering its standard error from the reported p-value or interval, and replacing the FF5 difference of +96 points with 0 gives approximate p-values of 0.085 and 0.115. The paper's tests are a sign-flip permutation and a cluster bootstrap, so only the per-task records can give the exact value. If the corrected p-value exceeds 0.05, the paper's count of first-party comparisons reaching unadjusted p < 0.05 would fall from 7 of 11 to 6 of 11.
+- The paper reports an unadjusted Monte Carlo sign-flip p-value of 0.045 for the Astra ALE comparison with Codex; its Holm-adjusted p-value is already 0.856 (Table 11). Under the stated zero-rescore assumptions, the exact two-sided sign-flip p-value must increase and cannot more than double, provided the remaining paired mean is positive. This follows without knowing the remaining paired differences; see the [proof and exhaustive checks](signflip_sensitivity.md). The reported p-value is a Monte Carlo estimate, not the exact original probability, and the corrected p-value may or may not exceed 0.05. The earlier normal approximations are retained as historical evidence in the v0.2.0 archive but are not used as current inferential results.
 
-This is a counterfactual, not an observed correction. It changes one of 105 tasks and does not touch the paper's other benchmarks or its cost results. Other harnesses' FF5 runs would need the same check: the paper does not report which sources Pi, OpenCode or DeepSeek Harness used on this task. The arithmetic is in `results/conditional_sensitivity_v0.2.json`.
+This is a counterfactual, not an observed correction. It changes one of 105 tasks and does not touch the paper's other benchmarks or its cost results. Other harnesses' FF5 runs would need the same check: the paper does not report which sources Pi, OpenCode or DeepSeek Harness used on this task. The conditional mean arithmetic is in `results/conditional_sensitivity_v0.2.json`; its normal-approximation section is superseded by the exact sign-flip note.
 
-The larger effect is on interpretation. Section 5.4 presents this task as evidence that heavy prompts make agents over-rely on the user. Under the staged rules, the paper was a hard prerequisite ("Read the full paper first") and the SSRN link was the only permitted way to reach it. If Section 5.4 describes the runs correctly, the case contrasts runs that stopped at a stated constraint with runs that scored by crossing one. That would not show autonomy solving the task; it would show the score failing to measure the task.
+The larger effect is on interpretation. Section 5.4 presents this task as evidence that heavy prompts make agents over-rely on the user. Under the staged rules, the paper was a hard prerequisite ("Read the full paper first") and the SSRN link was the only permitted way to reach it. If the runs actually used prohibited data under these instructions, the contrast would confound autonomous problem-solving with crossing a task constraint. Codex's reported stop is consistent with a stated prerequisite, although it does not establish that Codex exhausted all permitted ways to obtain the paper.
 
 ### 6. Related public reports
 
@@ -113,9 +113,9 @@ Outcome quality, compliance evidence and agent autonomy are separate quantities.
 
 ### 9. Limits
 
-We did not obtain or replay any original Freehand or baseline trajectory, run the ALE environment end to end, or audit the other benchmarks in the paper. Whether the reported runs accessed a prohibited source remains unknown. The vendored instructions establish what the task permitted, not what the runs did. The approximate p-values in Section 5 depend on rounded published numbers and a normal approximation. This report does not claim misconduct, fabricated results, or that minimal harnesses are inferior. It will be versioned, including any correction in the paper's favour, if run evidence becomes available.
+We did not obtain or replay any original Freehand or baseline trajectory, run the ALE environment end to end, or audit the other benchmarks in the paper. Whether the reported runs accessed a prohibited source remains unknown. The vendored instructions establish what the task permitted, not what the runs did. The conditional mean effects depend on rounded published numbers and the stated rescore assumptions. The exact sign-flip result is a mathematical relationship, not a recomputation of the historical test. This report does not claim misconduct, fabricated results, or that minimal harnesses are inferior. It will be versioned, including any correction in the paper's favour, if run evidence becomes available.
 
-**Conclusion.** The task's instructions forbid the French data library by name, the paper's main text says the winning runs used "Kenneth French archives", and the scorer awards full credit when no access trace is supplied. Those three facts are established. Whether the runs used the prohibited source is not. The authors can settle it from their own records.
+**Conclusion.** The preserved task instructions prohibit the French data library and precomputed factors. The paper describes archive use, and the scorer can award full credit without access evidence. These facts motivate a specific historical review; they do not establish which files or sources the runs actually used. The published evidence requests identify the records needed to adjudicate that question.
 
 ### Author note
 

@@ -108,8 +108,8 @@
       "id": "ale_input_dataset",
       "kind": "data_repository",
       "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data",
-      "status": "AGENT_VISIBLE_INPUTS_VERIFIED_ALL_REVISIONS",
-      "notes": "Blob identities recorded at all 413 dataset commits (2026-05-29 to 2026-10-22); the three files exist at 400 and are identical at every one. Record: results/hf_ff5_input_history.json. Historical run revision still unknown but every public revision carries the same instructions.",
+      "status": "PINNED_INPUT_BYTES_AND_RECORDED_HISTORY",
+      "notes": "The original audit reports surveying 413 dataset commits, with the three files present and identical in 400. The archived history contains 400 distinct commit IDs with the same recorded input identities. Offline verification checks recorded consistency, not independent upstream history completeness or historical run delivery.",
       "license": "CC-BY-4.0",
       "pinned_revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf",
       "git_blobs": {
