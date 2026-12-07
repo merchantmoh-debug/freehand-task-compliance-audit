@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1, 2026-12-07 (metadata only)
+
+- Added the Zenodo DOIs (all versions 10.5281/zenodo.24930647; v0.2.0 10.5281/zenodo.24930648) to `README.md` and `CITATION.cff`.
+- Recorded that the two evidence requests were posted, as microsoft/FreeHand#270 and rdi-berkeley/agents-last-exam#144.
+- No change to code, data, results or findings. The v0.2.0 tag and its Zenodo archive are unchanged.
+
 ## 0.2.0, 2026-12-07 (first public release candidate)
 
 - Added the agent-visible FF5 task inputs from the ALE Hugging Face dataset and a record of their Git blob identity at every dataset commit. The prompt forbids Ken French's data library and precomputed factor files by name, and is identical at all 400 commits that contain it (29 May to 22 October 2026). This replaces an earlier, unverified note about such a ban.

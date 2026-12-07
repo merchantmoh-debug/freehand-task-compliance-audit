@@ -2,7 +2,15 @@ cff-version: 1.2.0
 message: "If you use this package, please cite it as below."
 title: "Numerical Reward Is Not Task Compliance: An Independent Audit of the Freehand FF5 Case"
 type: software
-version: 0.2.0
+version: 0.2.1
+doi: 10.5281/zenodo.24930647
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24930647
+    description: "All versions (Zenodo concept DOI)"
+  - type: doi
+    value: 10.5281/zenodo.24930648
+    description: "Version 0.2.0"
 date-released: 2026-12-07
 authors:
   - family-names: Al-Zawahreh

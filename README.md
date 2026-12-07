@@ -1,6 +1,8 @@
 # Freehand / Agents' Last Exam: an independent task-compliance audit
 
-**Research note and reproducibility package, v0.2.0, 2026-12-07.** Author: Mohamad Al-Zawahreh. Independent and not peer reviewed. This is not an official benchmark correction.
+**Research note and reproducibility package, v0.2.1, 2026-12-07.** Author: Mohamad Al-Zawahreh. Independent and not peer reviewed. This is not an official benchmark correction.
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24930647 (all versions; v0.2.0 is https://doi.org/10.5281/zenodo.24930648). Questions to the maintainers: microsoft/FreeHand#270 and rdi-berkeley/agents-last-exam#144.
 
 ## Main result
 

@@ -1,4 +1,6 @@
-# Public evidence requests (drafts, not posted)
+# Public evidence requests
+
+Posted on 2026-12-07, with `[RELEASE_URL]` replaced by https://github.com/merchantmoh-debug/freehand-task-compliance-audit/releases/tag/v0.2.0: the Freehand request as https://github.com/microsoft/FreeHand/issues/270 (11:26 UTC) and the ALE request as https://github.com/rdi-berkeley/agents-last-exam/issues/144 (11:26 UTC). The ALE issue also links to #270. The drafts below are kept as written.
 
 Checked on 2026-12-07 before drafting: neither repository has an issue about the FF5 task's sources. Freehand issue #203 asks for per-task results and trajectory exports in general, and ALE issue #114 reports reference answers reachable during runs. The requests below are narrower and link to both instead of repeating them. Replace `[RELEASE_URL]` with the immutable release link before posting.
 
