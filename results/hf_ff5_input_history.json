@@ -1,0 +1,4002 @@
+[
+ {
+  "commit": "505d1d2767c2e0d16ed591571e7ba01d0ba47b8f",
+  "date": "2026-05-29T04:48:13.000Z",
+  "title": "Update inputs: business_finance/ff5_public_reconstruction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ddb73b876e73efb42b034f2a7841e114f03fa267",
+  "date": "2026-05-29T04:48:15.000Z",
+  "title": "Update inputs: business_finance/financial_stmt_reconstruction_aapl_fy2024/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0b09dea2eaa5d1a660b45ad31f697112e7d8d603",
+  "date": "2026-05-29T04:48:16.000Z",
+  "title": "Update inputs: business_finance/internal_employee_agent_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6821107391d7deaddd5a992ee25402a6b0380b22",
+  "date": "2026-05-29T04:48:18.000Z",
+  "title": "Update inputs: business_finance/legal_ma_consistency_audit_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "543fe55edff493e12d1e1253f1ea7f34cd040a72",
+  "date": "2026-05-29T04:48:19.000Z",
+  "title": "Update inputs: business_finance/llm_ecosystem_privacy_audit_realdata_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ed8b99c8f7d33cb35054c19e91507757900fdc6a",
+  "date": "2026-05-29T04:48:20.000Z",
+  "title": "Update inputs: business_finance/metabase_bi_dashboard_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1f2e47ff0c526d347fb0dc4f68732aed63af6912",
+  "date": "2026-05-29T04:48:21.000Z",
+  "title": "Update inputs: business_finance/odoo/odoo_compact",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "181745438959c9cefb0c33d6ff74bf3042344efc",
+  "date": "2026-05-29T04:48:24.000Z",
+  "title": "Update inputs: business_finance/pe_screening_memo_1/zscaler_fy2025",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "082fe598ebd061583983bfad3cb8e45d81f8678d",
+  "date": "2026-05-29T04:48:26.000Z",
+  "title": "Update inputs: business_finance/saas_onepager_brand_refresh_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4f08bd9a47821711e799d16e900af0a2a0bd6e28",
+  "date": "2026-05-29T04:48:42.000Z",
+  "title": "Update inputs: business_finance/sec_10k_financial_parsing/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6a26b0dac56c26104f45b3a4331923be1740e031",
+  "date": "2026-05-29T04:48:43.000Z",
+  "title": "Update inputs: business_finance/sse_northbound_programmatic_trading_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "227b7a368c748858f22f6d00074ee82016e0769c",
+  "date": "2026-05-29T04:48:46.000Z",
+  "title": "Update inputs: business_finance/taxform_4_1/variant_1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1459ec458117d29ee382b2c8c21517baedb87453",
+  "date": "2026-05-29T04:48:47.000Z",
+  "title": "Update inputs: computing_math/cfr_game_theory_equilibrium/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a5e45e920e757b32517bcb479df14dfcb23f3add",
+  "date": "2026-05-29T04:48:47.000Z",
+  "title": "Update inputs: computing_math/branch_bound_atsp/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6f544c6cf93a28c2ec50c4fdc385b04a7e97ed8c",
+  "date": "2026-05-29T04:48:48.000Z",
+  "title": "Update inputs: computing_math/clustered_cyclic_code_circuit_level_simulation/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "01290cae4143bf931e0428b01731740c1c6f6bde",
+  "date": "2026-05-29T04:48:50.000Z",
+  "title": "Update inputs: computing_math/cost_optimization_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f443ee53dad2e31abcbcb35c2b1900c066cd2f63",
+  "date": "2026-05-29T04:48:52.000Z",
+  "title": "Update inputs: computing_math/data_pipeline_etl_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "98ffedfb2e1fd57895a507b731cedf342fb3ac9b",
+  "date": "2026-05-29T04:48:52.000Z",
+  "title": "Update inputs: computing_math/cp_test_gen_1/default",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "cd04bdc043bc7e16d5190fc06a47e41cb504eb25",
+  "date": "2026-05-29T04:48:53.000Z",
+  "title": "Update inputs: computing_math/dit_pipeline_cfg_alignment_fid_256_001/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "77a217c70a646605d0af94228c0472242ce36239",
+  "date": "2026-05-29T04:48:54.000Z",
+  "title": "Update inputs: computing_math/ghidra_malware_config_extraction_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "44bc483adae55dcda04d4f7b5ef783044375679d",
+  "date": "2026-05-29T04:48:56.000Z",
+  "title": "Update inputs: computing_math/ising_post_measurement_1/n10_critical_u01_correlators",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "9211f75b398ce1d69e7bb535c1b08e71239dbf82",
+  "date": "2026-05-29T04:48:56.000Z",
+  "title": "Update inputs: computing_math/go_game_reconstruction_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "eb754e811522d28a70973dd80ab7dcc492ce3e58",
+  "date": "2026-05-29T04:48:57.000Z",
+  "title": "Update inputs: computing_math/k3_abelian_extensions/h_4_4_4_m_1_8",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d7ca352f9fafc17a0f8b23162d0f54cb51718b3f",
+  "date": "2026-05-29T04:48:58.000Z",
+  "title": "Update inputs: computing_math/k8s_migration_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d3bc3c35569eb13d78707eddfa2a66472921906b",
+  "date": "2026-05-29T04:48:59.000Z",
+  "title": "Update inputs: computing_math/k8s_payment_api_root_cause_analysis/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c1d12c5cab724194b4bb76ded58978d6735a9dc1",
+  "date": "2026-05-29T04:49:09.000Z",
+  "title": "Update inputs: computing_math/mp_checkpoint_consolidation_v2/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c99ecb65c8cf6d6f99146f6d25043955ddeac193",
+  "date": "2026-05-29T04:49:10.000Z",
+  "title": "Update inputs: computing_math/newyear_keygen2/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "14b6ae290ee1ecd8f163c4175f54c336aaf72673",
+  "date": "2026-05-29T04:49:12.000Z",
+  "title": "Update inputs: computing_math/os_log_permission_guard_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e7a7f6cd9b439a466e0dddab1dd1f9957ba274cf",
+  "date": "2026-05-29T04:49:17.000Z",
+  "title": "Update inputs: computing_math/particle_filter_nonlinear_tracking/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "263c61a3c11a0777d3f5fed0686b6aed81e14212",
+  "date": "2026-05-29T04:49:17.000Z",
+  "title": "Update inputs: computing_math/paper_reproduction_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5e3032159eabb7d676d832b93a244c7b29c0d56c",
+  "date": "2026-05-29T04:49:22.000Z",
+  "title": "Update inputs: computing_math/pcap_enterprise_triage_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0637198878596429fc762e4f1828f304cff844ae",
+  "date": "2026-05-29T04:49:29.000Z",
+  "title": "Update inputs: computing_math/recsys_cold_start_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ddae7ab8889cb2db4c9eed5bc8b37c04a7c2e51a",
+  "date": "2026-05-29T04:49:29.000Z",
+  "title": "Update inputs: computing_math/ranking_node_feature_parity_recovery_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "58355caf38842eab99f214619782f2b61b5c637d",
+  "date": "2026-05-29T04:49:31.000Z",
+  "title": "Update inputs: computing_math/synthetic_causal_structure_inference/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c613dd02fb308e21098c5d4f91129a8b67669324",
+  "date": "2026-05-29T04:49:35.000Z",
+  "title": "Update inputs: computing_math/tris_crackme/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c2a9af41937758504226a9c48e18d4b54fc34c3d",
+  "date": "2026-05-29T04:49:36.000Z",
+  "title": "Update inputs: education_info/homework_grading_numerical_pdes_instance_02/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8996417aa6f6bd8046c3ee9eb7922ab5ce8897f1",
+  "date": "2026-05-29T04:49:37.000Z",
+  "title": "Update inputs: education_info/marc_remediation_folio_overlay/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "88d769c830b35902a59b5bf9f0ca7c034109903f",
+  "date": "2026-05-29T04:49:40.000Z",
+  "title": "Update inputs: education_info/moodle_gradebook_closeout_reconciliation/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4a8452adbfcf0532a817c15f0aa900a09b480e5d",
+  "date": "2026-05-29T04:49:43.000Z",
+  "title": "Update inputs: education_info/yi_manuscript_translation_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c2f78d35e26296de39a85246a09bd1ab7ac51107",
+  "date": "2026-05-29T04:49:44.000Z",
+  "title": "Update inputs: engineering/Analog_Active/Analog_Active_v1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ea9a0668b3bf0676cf40c588bfc5ae0ab7946320",
+  "date": "2026-05-29T04:49:47.000Z",
+  "title": "Update inputs: engineering/abb_irb6700_asset_to_urdf_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "09c6dc0b1671a3420d72793a9c1426bf881f3066",
+  "date": "2026-05-29T04:49:48.000Z",
+  "title": "Update inputs: engineering/aerospace_low_thrust_trajectory/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "57d93caf5be29f3eef60529dcd92d1a8f441bcd5",
+  "date": "2026-05-29T04:49:50.000Z",
+  "title": "Update inputs: engineering/cailian_road_highway_alignment_2/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "cf320cdacb7c23b03d38be48d1176801b2fbb8ed",
+  "date": "2026-05-29T04:49:51.000Z",
+  "title": "Update inputs: engineering/chisel_verilog_alignment_seq_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1f724e11722a9273e77f974e6a1cb2f47771d6c7",
+  "date": "2026-05-29T04:49:58.000Z",
+  "title": "Update inputs: engineering/humanoid_velocity_tracking_policy/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1204c2b430518e0d2b3664c2b753b64455f06d5d",
+  "date": "2026-05-29T04:50:09.000Z",
+  "title": "Update inputs: engineering/humanoid_wbc_policy_evaluation/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ec6eae79d64ed2a1e758a0d229dc3d169dbac5b8",
+  "date": "2026-05-29T04:50:11.000Z",
+  "title": "Update inputs: engineering/inner_support_elevation_optimization/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f13ebc12e77670ba8274c960a451b684afb6838a",
+  "date": "2026-05-29T04:50:13.000Z",
+  "title": "Update inputs: engineering/kicad_navswitch_library_integration_release_002/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "25fdfa5d0f05eb622e4c6a7336fe2c56a925384e",
+  "date": "2026-05-29T04:50:23.000Z",
+  "title": "Update inputs: engineering/mold-flow/230057",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "86987a498c70bdf6f81e77a1b7bf7d498da16340",
+  "date": "2026-05-29T04:50:25.000Z",
+  "title": "Update inputs: engineering/mpc_control_building_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d04b970f52589084ee00e06b932291e075e984f8",
+  "date": "2026-05-29T04:50:28.000Z",
+  "title": "Update inputs: engineering/openroad_sky130_ibex_pnr_signoff/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4e14967b3218933df57f3768a5f158bd43215d76",
+  "date": "2026-05-29T04:50:29.000Z",
+  "title": "Update inputs: engineering/pcb_layout_kicad_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "af5d3f0a54ae1a59a786a09bb5c53f5eb0dfb8ac",
+  "date": "2026-05-29T04:50:30.000Z",
+  "title": "Update inputs: engineering/power_10kv_feeder_reliability_001/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "609f504ace2ac8bfd41d8f5e7a15a523be09e591",
+  "date": "2026-05-29T04:50:33.000Z",
+  "title": "Update inputs: engineering/sanding_performance_scoring_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e5a3d0deca13040a7329e20adb23fc930c444d1f",
+  "date": "2026-05-29T04:50:34.000Z",
+  "title": "Update inputs: engineering/sumo_urban_am_peak_calibration/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "245989e1b5e495833b51be65f1f070fc6d9c1e88",
+  "date": "2026-05-29T04:50:36.000Z",
+  "title": "Update inputs: health_medicine/Clinical_Variant_Annotation/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "db467403c135791e7d7e6b925f2b055ad516725f",
+  "date": "2026-05-29T04:50:39.000Z",
+  "title": "Update inputs: health_medicine/causal_ihdp_ite_estimation_6a_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "97521ff6aad92b266ef4275706f035a7fdb58ae1",
+  "date": "2026-05-29T04:50:42.000Z",
+  "title": "Update inputs: health_medicine/crf_sdtm_mapping_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "993b9c15f4027bbfcd09b5f71e54e3562052b6d0",
+  "date": "2026-05-29T04:50:44.000Z",
+  "title": "Update inputs: health_medicine/crf_sdtm_mapping_4/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c23735c27ed58562b359016d5e5c507c34d4f376",
+  "date": "2026-05-29T04:50:47.000Z",
+  "title": "Update inputs: health_medicine/ct_geometry_calibration_catphan/instance_1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ca280fde2761d51ecc81eb1737cb5a8a1af7d828",
+  "date": "2026-05-29T04:53:00.000Z",
+  "title": "Update inputs: health_medicine/epidemiology_forecast/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "efc173413190ed84c2620750afd202f7924d4f8b",
+  "date": "2026-05-29T04:53:02.000Z",
+  "title": "Update inputs: health_medicine/flusight_offline_hosp_forecast_2024_12_14/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "add29c872e6d83411d4c96112022df486a9a8488",
+  "date": "2026-05-29T04:53:04.000Z",
+  "title": "Update inputs: health_medicine/healthcare_bias_audit_27a_public_replication_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dc758b302e167900378e9e379c44ba9a0277de6b",
+  "date": "2026-05-29T04:53:05.000Z",
+  "title": "Update inputs: health_medicine/healthcare_sap_group_sequential_nsclc/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4613d2d745a97439cdf1add18dff92b4d31eaa74",
+  "date": "2026-05-29T04:53:06.000Z",
+  "title": "Update inputs: health_medicine/healthcare_tcga_luad_survival_kras/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c2c93c1f463bfedc411731ca47bec74e6a34ad94",
+  "date": "2026-05-29T04:53:07.000Z",
+  "title": "Update inputs: health_medicine/healthcare_variant_annotation_pipeline/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "40a5ca990cd02f5bc04ec8e4116b0bfbf1271c96",
+  "date": "2026-05-29T04:53:21.000Z",
+  "title": "Update inputs: health_medicine/limited_angle_ct_dps_reconstruction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "044ae297c79d50fe688a4e5101581ea3a91458ba",
+  "date": "2026-05-29T04:53:23.000Z",
+  "title": "Update inputs: health_medicine/ltmle_targeted_bootstrap_simulation_study/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "23e587ae941f68f78265f301e40a93a484307fee",
+  "date": "2026-05-29T04:53:27.000Z",
+  "title": "Update inputs: health_medicine/microdicom_nih_cxr_reader_adjudication/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e3fe5bd4d9c16fbaeaf85a065df51880f0d5fc6b",
+  "date": "2026-05-29T04:53:28.000Z",
+  "title": "Update inputs: health_medicine/nhanes_confounder_sensitivity_analysis/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "82a68f1fa70b3550b637b1b594e3890a98b48367",
+  "date": "2026-05-29T04:55:05.000Z",
+  "title": "Update inputs: health_medicine/nsclc_radiomics_cox_signature_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "02eae81ef1367f2bca36affba96f1b6e223182d8",
+  "date": "2026-05-29T04:55:15.000Z",
+  "title": "Update inputs: health_medicine/obermeyer_bias_reproduction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c2340b7a01cadbda965bc0285bee408141922161",
+  "date": "2026-05-29T04:55:18.000Z",
+  "title": "Update inputs: health_medicine/prostate_imrt_matrad_reproduction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "af893d2d30e5bbde889fc52f4aa4a0d1adfc346e",
+  "date": "2026-05-29T04:55:20.000Z",
+  "title": "Update inputs: health_medicine/public_health_mask_mandate_ratio/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e755ba4c5cd64bbaa1079ff6e8be136a30fb2920",
+  "date": "2026-05-29T04:55:22.000Z",
+  "title": "Update inputs: health_medicine/replicate_paper_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "79909decf1ee713dd1f174287cbf5ae11f231680",
+  "date": "2026-05-29T04:55:25.000Z",
+  "title": "Update inputs: health_medicine/sa_aki_phenotyping/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a69fb4ce52df04684e6e72fc136688276a81a79b",
+  "date": "2026-05-29T04:55:28.000Z",
+  "title": "Update inputs: health_medicine/scene3_skullstrip_qc/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c3ac203e6df45318f5a145cfde65ed2ea36ae9e6",
+  "date": "2026-05-29T04:55:29.000Z",
+  "title": "Update inputs: health_medicine/simglucose_safe_basal_control_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "292c9fb0503d52a409ce180c187908b15ed2eae0",
+  "date": "2026-05-29T04:56:02.000Z",
+  "title": "Update inputs: health_medicine/wsi_tumor_localization_1/center_point",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7ad2b15290b75e2a7c566ff33b511730c5c4a14e",
+  "date": "2026-05-29T04:56:03.000Z",
+  "title": "Update inputs: legal/agora_governance_classify_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "88ddf015346f4f4e370587b9a1c29d54da911484",
+  "date": "2026-05-29T04:56:05.000Z",
+  "title": "Update inputs: legal/legal_dr_fees_01/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "323c1a6484b576bf6f09096b5043f94c6b5c432d",
+  "date": "2026-05-29T04:56:07.000Z",
+  "title": "Update inputs: life_sciences/WGS_Variant_Calling/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7aab4cefb98d5e5e87f72e3345b167aee07c5381",
+  "date": "2026-05-29T04:56:08.000Z",
+  "title": "Update inputs: life_sciences/amber_minimization_script_prep_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a3fb8f94f6adc9a7e1cf9894481963b96c2b5ef6",
+  "date": "2026-05-29T04:56:12.000Z",
+  "title": "Update inputs: life_sciences/amber_three_stage_mmgbsa_workflow_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "32c90a4c85ac3849b4888718bae77b485da91669",
+  "date": "2026-05-29T04:56:16.000Z",
+  "title": "Update inputs: life_sciences/cell_tracking_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1fff164fcd56db9817d8e51f27e27f383dc3f2d4",
+  "date": "2026-05-29T04:56:19.000Z",
+  "title": "Update inputs: life_sciences/cell_translocation_analysis/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4cc9542b758832caf83dd80b93614cc292441b99",
+  "date": "2026-05-29T04:56:21.000Z",
+  "title": "Update inputs: life_sciences/gene_expression_differential_analysis_functional_enrichment_analysis_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "fb1db9a3659293638e24933f96da2a313bebbdab",
+  "date": "2026-05-29T04:56:22.000Z",
+  "title": "Update inputs: life_sciences/genomic_interval_processing_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4d00555d3e24e037eb86c31df4b86dfa0544c901",
+  "date": "2026-05-29T04:56:40.000Z",
+  "title": "Update inputs: life_sciences/hg002_chr22_germline_variant_pipeline/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "52f92cc0e7ec8e66ef930c1c180b96013fedde64",
+  "date": "2026-05-29T05:01:09.000Z",
+  "title": "Update inputs: life_sciences/idp_ensemble_scoring/default",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c53bc1143fc5818ccffca60c3a76bb01a48ece99",
+  "date": "2026-05-29T05:11:59.000Z",
+  "title": "Update inputs: life_sciences/spatial_transcriptomics_spatial_domain_identification/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1126b8aaf99c1b05a20f720ffbc9932853ac5f7b",
+  "date": "2026-05-29T05:12:45.000Z",
+  "title": "Update inputs: life_sciences/tcga_brca_deg_analysis/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4fe89d9f7290075e5a2e194041f93fa73b1625fd",
+  "date": "2026-05-29T05:13:00.000Z",
+  "title": "Update inputs: life_sciences/tms_marrow_cell_type_annotation_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "90e497b13587c8db8318641d7b0b70fb2e96f3bd",
+  "date": "2026-05-29T05:13:14.000Z",
+  "title": "Update inputs: life_sciences/tp53_locus_variant_histone_browser_svg/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "48f4bbadd1304860385647a01473f058e85cafcd",
+  "date": "2026-05-29T05:13:18.000Z",
+  "title": "Update inputs: life_sciences/yeast_colony_detection/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f5492674a2ff45146ef7de33d9d1ffac1a4428c1",
+  "date": "2026-05-29T05:13:21.000Z",
+  "title": "Update inputs: life_sciences/zdock_hiv_dimer_interface_scoring_v1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7119cc753d20987584ad30ab82a5d7230fd98535",
+  "date": "2026-05-29T05:13:33.000Z",
+  "title": "Update inputs: other/aerobics_wc2026_portugal_trio_difficulty_scoring/variant_1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e04ac93c1a6284aab38f608dad8d8d5c049c2232",
+  "date": "2026-05-29T05:13:43.000Z",
+  "title": "Update inputs: other/mota_exploration/mota_24_ez",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "32dfd879c645925b4403bb2729559eaab5257291",
+  "date": "2026-05-29T05:13:50.000Z",
+  "title": "Update inputs: physical_sciences/adapt_vqe_molecular_energy/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "06b2313bfd0a1afc8912055a6b464ef517ea1026",
+  "date": "2026-05-29T05:14:16.000Z",
+  "title": "Update inputs: physical_sciences/climate_prediction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3cea20c3e8924126f4cd0c6ebe273b001e3c9d8c",
+  "date": "2026-05-29T05:14:40.000Z",
+  "title": "Update inputs: physical_sciences/egt710_table1_smiles_extraction/table1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1c04ecfdd27baafabb3f3a228029b417eb6f48f6",
+  "date": "2026-05-29T05:14:44.000Z",
+  "title": "Update inputs: physical_sciences/exact_diag_heisenberg_j1j2/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7bbded7030f8e68dc88cd96837ed9cddc8ef87ca",
+  "date": "2026-05-29T05:14:46.000Z",
+  "title": "Update inputs: physical_sciences/gillespie_gene_regulatory_network/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c4a9c96dd2dd295bf86b7d3bead561e0faa74b03",
+  "date": "2026-05-29T05:14:50.000Z",
+  "title": "Update inputs: physical_sciences/glm_lake_calibration/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "54d6ff239e2e1cbdae28dd733fe4f9513c2994c8",
+  "date": "2026-05-29T05:14:55.000Z",
+  "title": "Update inputs: physical_sciences/hst_acs_wfc_visit_reduction/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e1ae991c62d4bae02b6c331c554e884d9da85c79",
+  "date": "2026-05-29T05:14:59.000Z",
+  "title": "Update inputs: physical_sciences/ketcher_smiles_reproduction/7yy",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1d7bc29082a80c89b1803764fd5a2705d8730f35",
+  "date": "2026-05-29T05:15:03.000Z",
+  "title": "Update inputs: physical_sciences/lenacapavir_sar_table2_extraction/table2",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1065486c02303eb40d52635f3998608f3c72b3d6",
+  "date": "2026-05-29T05:15:06.000Z",
+  "title": "Update inputs: physical_sciences/molecular_structure_plausibility/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f20a00e041607e5e9eabd79ad145e36f780765bd",
+  "date": "2026-05-29T05:15:11.000Z",
+  "title": "Update inputs: physical_sciences/mose2_bse_absorption_soc/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "36415cbebaa399702b97074559e7076e5ce0a299",
+  "date": "2026-05-29T06:31:07.000Z",
+  "title": "Update inputs: 4 tasks",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d2df31527a52aecfd7a6fec93ec67d41575b50b8",
+  "date": "2026-05-29T08:10:19.000Z",
+  "title": "Update inputs: engineering/gcode/125162_319",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5d8e0da9c5187941d22d899bf0ac0fada40ac88b",
+  "date": "2026-05-29T08:11:38.000Z",
+  "title": "Update inputs: life_sciences/merfish_image_decoding_segmentation_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f2bbfa784709e2a7d8b25e9cfba93bb48882a724",
+  "date": "2026-05-29T08:11:48.000Z",
+  "title": "Update inputs: life_sciences/protein_function_annotation_instance_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1cafa8603218e72f71f288afbba64b8e48b9191d",
+  "date": "2026-05-29T08:11:54.000Z",
+  "title": "Update inputs: life_sciences/pseudotime_de/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2fb1bd3685781c123c86df9582f291180d35d866",
+  "date": "2026-05-29T08:11:58.000Z",
+  "title": "Update inputs: life_sciences/rgi_mcr1_colistin_v2/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ae0452b66a56d043b4e6bb4452af576327f7ad0c",
+  "date": "2026-05-29T08:12:01.000Z",
+  "title": "Update inputs: physical_sciences/phonon_dispersion_thermodynamics/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d521d7ad3c999e9f127c3c1ab156953c6b3aa394",
+  "date": "2026-05-29T08:12:04.000Z",
+  "title": "Update inputs: physical_sciences/qm9_mmff94_forcefield_survey_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c19129e0e41a6be3d4bdef83fc694ad151184b99",
+  "date": "2026-05-29T08:12:26.000Z",
+  "title": "Update inputs: psychology_neuro/celegans_neuron_tracking/137",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8c4067a884f96a197c9c80ca6ab6100446f92e96",
+  "date": "2026-05-29T08:12:29.000Z",
+  "title": "Update inputs: psychology_neuro/neuroscience_pub_figure_reproduce_1/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "289e5590c72ce8650e6113224589e2404ac9edf2",
+  "date": "2026-05-29T08:12:34.000Z",
+  "title": "Update inputs: psychology_neuro/reddit_ai_post_codebook_boolean_coding/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f23d4eaa6d6241f76983509b02f882cd423ff329",
+  "date": "2026-05-29T08:12:36.000Z",
+  "title": "Update inputs: psychology_neuro/scene2_resample/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "73db685253a97b85737cd14b60615015375ddce8",
+  "date": "2026-05-29T08:12:42.000Z",
+  "title": "Update inputs: 5 tasks",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3aaa682d6cd8c7931a4f39a7c0e3c9fb38c705df",
+  "date": "2026-05-29T08:12:50.000Z",
+  "title": "Update inputs: 5 tasks",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "bb1aef9a2889365b9f2203bb34fb13dcf1907b3e",
+  "date": "2026-05-29T20:21:14.000Z",
+  "title": "Remove leaked final render Final Clips.mp4 from video_reconstruction/international_festival inputs",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c6a7005545097f261cfb1a47178b745e8a5ade65",
+  "date": "2026-05-29T20:26:02.000Z",
+  "title": "Track binary input extensions via LFS",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a62f163fe915de0ab0d90d38fe09f3837a9dce62",
+  "date": "2026-05-29T20:26:15.000Z",
+  "title": "Update inputs: health_medicine/ecg_rhythm_conduction_ptbxl/ptbxl_2263",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3c2cfb07b08497f221fac6fca8820b7fcc57ef01",
+  "date": "2026-05-29T20:26:56.000Z",
+  "title": "Update inputs: health_medicine/ecg_superclass_ptbxl/ptbxl_1386",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "bfc42ab5fdb8d22f8a3957c83d44832ba06ae6d9",
+  "date": "2026-05-29T20:27:21.000Z",
+  "title": "Update inputs: physical_sciences/computational_materials_science/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d9bd2a68c2d6231908fb7a29e24f7644a5045991",
+  "date": "2026-05-29T20:27:25.000Z",
+  "title": "Update inputs: physical_sciences/silicon_bse_absorption/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b094004db2c0b876b4a264a493c2f06c3c54b3d5",
+  "date": "2026-06-05T04:06:14.000Z",
+  "title": "Update README: cross-link ALE dataset family",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "54eb8829bab167219a28e58121e1b8fe69435332",
+  "date": "2026-06-05T04:19:34.000Z",
+  "title": "Disable auto dataset viewer (file-browser repo)",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1658ee21b1337e8a13a5a12a5336862e26f91b60",
+  "date": "2026-06-11T20:03:02.000Z",
+  "title": "Update README",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e50b2233a18ec7db7c5de2c2a21c819bdcb545f5",
+  "date": "2026-06-11T20:03:09.000Z",
+  "title": "Track binary input extensions via LFS",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "83bd1b6fa6b03522a8e0444c8f9801b5f096e814",
+  "date": "2026-06-11T20:03:18.000Z",
+  "title": "Update inputs: 4 tasks",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f45aed7c6a231fab4383a0519e3ef41056b7deae",
+  "date": "2026-06-11T20:04:13.000Z",
+  "title": "Track binary input extensions via LFS",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7eaa4c82dc36988965b436ee3de61ed287493210",
+  "date": "2026-06-11T20:04:26.000Z",
+  "title": "Update inputs: engineering/2d_drawings_to_3d_building_model/base",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ee84c891ad177dc10860ccab1fed3b7538669120",
+  "date": "2026-06-12T18:28:45.000Z",
+  "title": "Restore ALE dataset-family README (cross-links; re-add family table)",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c77fffd57f9005a08bc35482c4418d9937fa9cfb",
+  "date": "2026-06-13T21:35:23.000Z",
+  "title": "Update README",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2ccdb619e278be2ae6ceb323bf5a2b59a1932d24",
+  "date": "2026-06-13T21:38:31.000Z",
+  "title": "Track binary input extensions via LFS",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "cf68d0dd26d98b62bb8039d636952e547c0fd8e8",
+  "date": "2026-06-13T21:55:30.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ccfba822d484e173aaa2c18981aff580366009ce",
+  "date": "2026-06-13T21:55:37.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ecea410b1b394e5ee61c8ab91b84d368810db85e",
+  "date": "2026-06-13T21:55:42.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "21eff6206c1ba86d3657ed6f0b3b90b410e54931",
+  "date": "2026-06-13T21:55:45.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "449846b0cce207d9ee43539312575bd4522e066c",
+  "date": "2026-06-13T21:55:47.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c8b497e15977e9f22808784fb25a4145ef6075b1",
+  "date": "2026-06-13T21:55:52.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e4718ecba493ce332724f104b856a140e8dfdabc",
+  "date": "2026-06-13T21:56:12.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f3f1dc8c469fd2fdd19948ee81912252b6d06751",
+  "date": "2026-06-13T21:56:21.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6c566585aa5c25be69ba9013dcc9e0b467b46711",
+  "date": "2026-06-13T21:56:28.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f84eb066cfddb00f6fd829a4ee4478996f4fcc20",
+  "date": "2026-06-13T21:56:31.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3120ee161c346894683a8dcc8f4b51eba5a1e0b5",
+  "date": "2026-06-13T21:56:35.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "197a9d1deecbaae554bcef3e9f96ed10d45df65e",
+  "date": "2026-06-13T21:56:40.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ccef217c2d5f148979fe972fe1738087f325cbcf",
+  "date": "2026-06-13T21:56:48.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "16b1aa28f241d5485a109f4ffe75b372a7252d27",
+  "date": "2026-06-13T21:56:52.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "37cdee16c5694887836d291c14dc72c76ba5d68c",
+  "date": "2026-06-13T21:57:47.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "36285ae547c0ad9e965fde37895c3bccc36dcaef",
+  "date": "2026-06-13T21:58:37.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "211a79a940d503c1d82ec21fd7c839312069d5a4",
+  "date": "2026-06-13T21:58:42.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f74e7ef2a6e94b52612c9112454110a4d6872770",
+  "date": "2026-06-13T21:58:54.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "99a266d771daa1e1be9b38540aa070b43bef987c",
+  "date": "2026-06-13T21:58:59.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a8f555bf118fd02b05f071741a0890b4e6aa21b6",
+  "date": "2026-06-13T21:59:06.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "9d70bcfa3eb779d0d67823fee1608fa4c9b00ec1",
+  "date": "2026-06-13T21:59:11.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "96c81b3f51f373ff3ed54601dd4d06a9a071707b",
+  "date": "2026-06-13T21:59:35.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b1faca118109172c571d4cc1ed459f1482f2a8e0",
+  "date": "2026-06-13T22:00:11.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c390c243d436d079e6b40f4fbe94a808809dcc8c",
+  "date": "2026-06-13T22:00:19.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "89c347f403e4a0e68651c01bd3e47ce502b06035",
+  "date": "2026-06-13T22:00:25.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6396fde9a7e726701fd64df3f08d0417509719da",
+  "date": "2026-06-13T22:00:32.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1e5ab688aed2245b938268c252099cba29e34d46",
+  "date": "2026-06-13T22:00:37.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "89609b3d928fcff4756fd7900c4fd12da9c14cb6",
+  "date": "2026-06-13T22:00:43.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "576f13b27a7462955011c23df606ae8d02a21000",
+  "date": "2026-06-13T22:01:10.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0ee4acbf16dc65dd90351b2492ddfafc4122e0cf",
+  "date": "2026-06-13T22:02:43.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "990a92997689a2b5b85396c292924904ba38c1ee",
+  "date": "2026-06-13T22:02:51.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b7d76deed8ea70b4c1f2049923c447a03c3927d7",
+  "date": "2026-06-13T22:02:57.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6e925c2835874b6c51ec973701e268eb802b1818",
+  "date": "2026-06-13T22:04:20.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "11b7aac29764d6d8398196cf21b847d20c3a36e8",
+  "date": "2026-06-13T22:04:31.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "de5df9f3f9a34b0445925add8e1b7755f41787b5",
+  "date": "2026-06-13T22:04:35.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "033d574569f086d220317c3281ebc71da50875d9",
+  "date": "2026-06-13T22:04:53.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "64508c225703807d7a997d484203ad2778b4325e",
+  "date": "2026-06-13T22:04:57.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a21bbb6d9d2f4c23c14faabf47be0a2d3ed48b55",
+  "date": "2026-06-13T22:05:01.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6a4f0103754721008d043d18eb20619182601aa2",
+  "date": "2026-06-13T22:05:10.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "56d3aad8a08f42dd3ee2b5318973ea3a029ca128",
+  "date": "2026-06-13T22:05:15.000Z",
+  "title": "Update data: life_sciences/merfish_image_decoding_segmentation_1/base/software",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "eeeab80170d1136c86b7ef2c058e9e8b2c381b66",
+  "date": "2026-06-13T22:05:20.000Z",
+  "title": "Update data: life_sciences/protein_function_annotation_instance_1/base/software",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c11e60464cb6dbf2e7ac644253c2227699131a4d",
+  "date": "2026-06-13T22:05:30.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b36a7331663cd4bafad95bb8ecc6eac4aa7d9244",
+  "date": "2026-06-13T22:05:39.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a8e9e0542e3e345bab286a969fab0556719f351b",
+  "date": "2026-06-13T22:05:43.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "849ba6a90381acf05f4f8872a4778f0a1063f284",
+  "date": "2026-06-13T22:06:17.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "498b5941c8851786ef4fb3f7f8ba6143f1b947a5",
+  "date": "2026-06-13T22:06:28.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "876a116bdf91dc4c4e9e2ade06d90f82126887cf",
+  "date": "2026-06-13T22:44:21.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "04a4306234807564f6c8e6767a9310c25a1471db",
+  "date": "2026-06-13T22:44:27.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "51b9925dc595ceb50af19cfd02d483a5f0473454",
+  "date": "2026-06-13T22:44:31.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d697768562bd021c2cae3db8e1268fb27ec3df12",
+  "date": "2026-06-13T22:44:37.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4a53c4a8ae34383e444b1cda4805711a80ec8b82",
+  "date": "2026-06-13T22:44:41.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1c57686add2371cdf74842f1cfa4681321d557f3",
+  "date": "2026-06-13T22:44:43.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d71c88c587d2d67397e301cbece194892c2df078",
+  "date": "2026-06-13T22:44:45.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "fbd4c9de79d9d9abc38b1f1e7879e52247c1ccf3",
+  "date": "2026-06-13T22:44:49.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "bd09f7c4065e52b839e3ba5a17e7d0460cf9112f",
+  "date": "2026-06-13T22:44:53.000Z",
+  "title": "Update data: 5 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "899bc49f8bc18af76a4995c9f1b53f2435f78a1d",
+  "date": "2026-06-13T22:44:55.000Z",
+  "title": "Update data: 3 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "74e4be21329c9080a1ae69825fc2c231ee064116",
+  "date": "2026-06-13T22:51:30.000Z",
+  "title": "Update data: 2 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "82e04b088a46199c27a7cb309df1b76df4e618f2",
+  "date": "2026-06-13T23:37:21.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "9e358ff4daa83ad1cf81673b3470784e904f152e",
+  "date": "2026-06-13T23:37:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f08e93443cb76d999f2cee81a69b194b163e4920",
+  "date": "2026-06-13T23:37:42.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8e489bdd058dc1064f6502b1d7fb44e800b27674",
+  "date": "2026-06-13T23:37:49.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c0dd05462fa12f2675ae7aa3971e0fc37d046841",
+  "date": "2026-06-13T23:40:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2eec612fcad4b7033cd0f64131f61c63fc61a70c",
+  "date": "2026-06-13T23:40:37.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4498ce8625ced852dc4670dbd82c716b9c835539",
+  "date": "2026-06-13T23:40:42.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "caf546b5b95eb5d57dd6338255212ac98532c85f",
+  "date": "2026-06-13T23:40:47.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6714558fc0c1894356b4f9a82810f9452c7d0d47",
+  "date": "2026-06-13T23:40:51.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "06555c5349633b8c817fe639da0be18a000f4912",
+  "date": "2026-06-13T23:40:56.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2dc54a62f353a0c49c31aa6be7953cd119e9a772",
+  "date": "2026-06-13T23:41:01.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a2c85bf8eb186ebee94f92a313987d910cdea3d1",
+  "date": "2026-06-13T23:41:07.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f99d03fcc1272a9712f3bc79892af185fb2309da",
+  "date": "2026-06-13T23:45:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c16f45be35b8b6135d740163ec612ff584368ae7",
+  "date": "2026-06-13T23:45:38.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f1784da25b728a03f6ce5f774ee4412fc82d5abc",
+  "date": "2026-06-13T23:45:45.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a1301571df28a039445c9145b3cf936553e97f9b",
+  "date": "2026-06-13T23:45:51.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "9407ec4c368579e978f303bddf2161e0b9997d4a",
+  "date": "2026-06-13T23:45:58.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4f4bcf3c0691b234faa8773a0b8d3fb2c230672c",
+  "date": "2026-06-13T23:46:02.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4181a91f782fd4f238d98d02251fb039494e9306",
+  "date": "2026-06-13T23:46:10.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "35a1639de4862388012da7fb1cf29bfd1998eb16",
+  "date": "2026-06-13T23:46:17.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "86c77c77ae6f780fc06b3f2cac9c86d738121ac3",
+  "date": "2026-06-13T23:50:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6dde475882c83c72239ee5574baa2a0288f9d1bd",
+  "date": "2026-06-13T23:50:39.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "68b0b65ccbea1c8c60682e0fa5173e3e71a730a0",
+  "date": "2026-06-13T23:50:47.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ee0ec1ec3f390ab614ea885122039fc8e525d902",
+  "date": "2026-06-13T23:50:58.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b7abcc13a629153b894eed6d6ab3470509499fd3",
+  "date": "2026-06-13T23:51:03.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1523ba4807fbad244a4403eee4dfeda757962a20",
+  "date": "2026-06-13T23:51:11.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c9ddd4855fe9f12aa3e27cdacfcac49e4d7db311",
+  "date": "2026-06-13T23:51:16.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "27e6ace1d07347414c3563ebaf2060e8bfdc933d",
+  "date": "2026-06-13T23:55:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4a3831d3606fceaefec95db0b1f847ec4006435e",
+  "date": "2026-06-13T23:55:35.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "942cf99b25100a1cc4e43864390dd3c78beba365",
+  "date": "2026-06-13T23:55:41.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f4838592dc577ccaa79355ef969c59a1997adcdf",
+  "date": "2026-06-13T23:55:49.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e4343d1b120f95804ebdf4c5175634f1b61f395a",
+  "date": "2026-06-13T23:55:54.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "61b5d2bee4023f4516638af5ab278df17d7cf016",
+  "date": "2026-06-13T23:55:59.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "fa764da81e2f9241d2cd5cc07b051ca29b59daea",
+  "date": "2026-06-13T23:56:06.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e7d5617cb576635a27c2e90fb0457f82aa7f3157",
+  "date": "2026-06-13T23:56:11.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2a16a94e026284fda59ab00907bcd0f7822742b6",
+  "date": "2026-06-14T00:00:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dcbbc47b0feae5d37922836a2833f689e1e3891c",
+  "date": "2026-06-14T00:00:38.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2471478f61e51d5aff20aaa3ea24458e1e0c712c",
+  "date": "2026-06-14T00:00:45.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "02040bfd74156067d81637fee38a65607fee52b8",
+  "date": "2026-06-14T00:00:51.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dd63cfb7dc7fc3d05160eafc6ca37feb96f9862e",
+  "date": "2026-06-14T00:00:58.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d61a61586798bed697020858e32c1f0fdf1b2ec6",
+  "date": "2026-06-14T00:01:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "979d69ab6fa5b6f9e12125ef8053bcb532e08916",
+  "date": "2026-06-14T00:01:09.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ff9baf4b2409214c54206d826d9d99adbb12a764",
+  "date": "2026-06-14T00:01:14.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "abd8a77c99e45918f57f9f73ef16858c99634dd5",
+  "date": "2026-06-14T00:05:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8c1263c94f36100fa42e86f132cf1ccaed84d872",
+  "date": "2026-06-14T00:05:35.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6460917bf5373cb53bc5580dbffd8dd5fc583e96",
+  "date": "2026-06-14T00:05:51.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ce79f5c1a5d54eb8763a28b087b8ac3cf710a90e",
+  "date": "2026-06-14T00:06:03.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6cab9e0788cd934d9b1a98afd808584f3dbac88e",
+  "date": "2026-06-14T00:10:38.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "83969c7121838b6f4bae696b5b0e8c7c8081a947",
+  "date": "2026-06-14T00:11:03.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "92c4dc38d10ad39ab7828d96f1a12cb97bca0f78",
+  "date": "2026-06-14T00:15:33.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "42514d71432871b6b127559aeed4e541b4d6d987",
+  "date": "2026-06-14T00:15:59.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e3c8f2c3806ee4b651111d69b934f6b9892ebf51",
+  "date": "2026-06-14T00:20:29.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ceb96a31a9a944acb09485c7e676963ae94136e3",
+  "date": "2026-06-14T00:20:54.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f23674fe67ae3f1c4aa271f744f8d9b6ade9bce4",
+  "date": "2026-06-14T00:21:18.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "69185ae8c560cefc95cf0dba14f003c5ecd0ca71",
+  "date": "2026-06-14T00:25:47.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f46da1ed2fb8fbf69f22f25641878735913afbe2",
+  "date": "2026-06-14T00:26:12.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "fd6f5270286b3ff095b1af24db1ee949c85a744d",
+  "date": "2026-06-14T00:30:44.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a92e094ea5b95dfe7ad491629788dbe72d1a1a79",
+  "date": "2026-06-14T00:31:10.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "69743c0d0315d16a0447a05b91cb84a63f9dfa5a",
+  "date": "2026-06-14T00:35:40.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "db2a6910f14740b4b1b5b27de54c8e20aeb4fee1",
+  "date": "2026-06-14T00:36:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ceff76d955194191c0db4b7a9a4d5f9604b71a91",
+  "date": "2026-06-14T00:40:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1c4f2404613ea58a7f307804dab51c92ad21a0c7",
+  "date": "2026-06-14T00:40:56.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d68b1da28029c61629a02f42b87e835c2049d5fe",
+  "date": "2026-06-14T00:45:30.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e1620a51c6f0755e3720a1a66a024dd17b28c802",
+  "date": "2026-06-14T00:45:55.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3077e9cfee976e594beb10f1f7165587a98dde6c",
+  "date": "2026-06-14T00:46:20.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "64d9abab452c10ad9dc610b382551d427f756ba7",
+  "date": "2026-06-14T00:50:50.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "469234f3dca5791f9aec505d764cff9d58a6a827",
+  "date": "2026-06-14T00:51:15.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dd330273b1e4c7e26cf94e150880b205af7e275f",
+  "date": "2026-06-14T00:55:44.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "67e3a5f5360857b601e575fbed3a76c8aaa03456",
+  "date": "2026-06-14T00:56:07.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5fdf80c1938ba26a1df8d0aeca830bcd63f4e603",
+  "date": "2026-06-14T01:00:33.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d63b9aac99447c3ca7e43f8077c47939e6c5e293",
+  "date": "2026-06-14T01:00:45.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "923bf8ac9584b1c8b09ca3963ef555e09b38ff81",
+  "date": "2026-06-14T01:00:56.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e514d663a1f7976190a2ebc0696505875acb9607",
+  "date": "2026-06-14T01:05:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "132371c050ce2d426ef809e7185965a99edbc945",
+  "date": "2026-06-14T01:06:00.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f31768d504a25248dab0b087028336e90a7295c5",
+  "date": "2026-06-14T01:10:29.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5c37775e4b67bab7f0999c2ceb7fb43abd08ac13",
+  "date": "2026-06-14T01:10:54.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d2115573d983f7c2cff4ff3d8dead073082e6605",
+  "date": "2026-06-14T01:11:20.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e73f843b2a507b87ae5f1d25eaba42414e7a88da",
+  "date": "2026-06-14T01:15:48.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d8f80d725c24cce7f5449a8110ab08bfc5e0acfd",
+  "date": "2026-06-14T01:16:14.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2f51e2f39d69b15a3a96fad3f7a6f22afb7ff1dd",
+  "date": "2026-06-14T01:20:40.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6f6529bf1c2d242c5a1e057272deb45bdf44e219",
+  "date": "2026-06-14T01:21:06.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a93d6db8c30b99d0d84110355fd99504c29eedca",
+  "date": "2026-06-14T01:25:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c74d19e825917ad5561b5320e7924d64b23e9fba",
+  "date": "2026-06-14T01:26:02.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c10825d25c5ce8b444ec2222ef855c89e9d1b7f2",
+  "date": "2026-06-14T01:30:29.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "51918eacbda10af21408560afbed98638b35e69d",
+  "date": "2026-06-14T01:30:54.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e383f401c06466ffb90468e1300310b922147ebd",
+  "date": "2026-06-14T01:31:15.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6c692abbd79393d03910fce5c9414faadab287aa",
+  "date": "2026-06-14T01:35:48.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4fbdfdb8e0f79915992ca31b408b6738a603d821",
+  "date": "2026-06-14T01:36:14.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5313fdeb21e6cc1cc24f6484c4c00d6ae255d584",
+  "date": "2026-06-14T01:40:41.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dcd1df8a7d90e5b3cd7965b4518a850cc1f90f5d",
+  "date": "2026-06-14T01:41:06.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f0c745800b6b66cfc6a725be57a5196b66a99441",
+  "date": "2026-06-14T01:45:35.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f5f067dd788bc6e178f4fd2889fd2d69c208653f",
+  "date": "2026-06-14T01:45:59.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "45f988f0cc19fb68acbbcd4b2ce45640284c3af7",
+  "date": "2026-06-14T01:50:32.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "64c4b4c2d66fe939f0afc8fec1d42bb2d1db6a65",
+  "date": "2026-06-14T01:51:01.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "9e4364b81b9c1291b2a36171130470f9ea280fad",
+  "date": "2026-06-14T01:51:26.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6b97c190d2e27f63d0c8b326b06fdc8ec8968d31",
+  "date": "2026-06-14T01:55:52.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e6e07a6b2da70ebf96234efcab09ed4805210134",
+  "date": "2026-06-14T01:56:20.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1cf1f13236c44099bc5c1f73c3fc3d566685a23f",
+  "date": "2026-06-14T02:00:46.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f69138be9fb58250f7304550deb4b55fc6dd0196",
+  "date": "2026-06-14T02:01:13.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "12ee6cad4cad6b25f123eee6d771564fec475989",
+  "date": "2026-06-14T02:05:40.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1723ea37f17d658ac0cc6665c71409dc3dd64241",
+  "date": "2026-06-14T02:06:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "51e3e7a07ce1473ab21a9a735037938663d3b380",
+  "date": "2026-06-14T02:10:30.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "143263e4958e9f47fa00dd406056718e7e4bf122",
+  "date": "2026-06-14T02:10:53.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e28f0aaf6ae92b9e7759297e5c41e6ef6f15fd9b",
+  "date": "2026-06-14T02:15:27.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "cca5761e0f19929ce0593fa5acfb529ced163d10",
+  "date": "2026-06-14T02:15:53.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5ff650d03d672b87de1f0f6a4abe3cf5eb774d86",
+  "date": "2026-06-14T02:16:17.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "aa1ec8285b47f3e00db13b5a8e4116dc079817e9",
+  "date": "2026-06-14T02:20:46.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ee15677104413188f1f8e345371ae42ea7f7ca38",
+  "date": "2026-06-14T02:21:10.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e6e67367c92f98cfb54a42d822471db8d190282e",
+  "date": "2026-06-14T02:25:41.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "545ceef2054fb3cde874e807616d64edff982183",
+  "date": "2026-06-14T02:26:06.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6cf8fa803dbde95e3e8db118cbdb1a04ff850c17",
+  "date": "2026-06-14T02:31:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "32dc222f27cea5dffd27d7e2a4d852944385d7c4",
+  "date": "2026-06-14T02:31:14.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d741a5ad8c2fa6837abe0fe686eb8581508b8a48",
+  "date": "2026-06-14T02:31:24.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3cf8312a0ed6e234d25c845a4aa867e3d1f87fd2",
+  "date": "2026-06-14T02:35:28.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8e6cd67fab3e3d67a526a8e30844c9651ed528cb",
+  "date": "2026-06-14T02:35:46.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c9d34f770fe52fe003f48e381974b0b2c85bfcc9",
+  "date": "2026-06-14T02:36:08.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "072e17eaef4dba8308da151fe43e1f47c83fd796",
+  "date": "2026-06-14T02:40:43.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "12e3eee09bc53c874a8fa0364b0e107bbc069792",
+  "date": "2026-06-14T02:41:07.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "44421de9436e7d3a0f64c09571d1ebaafd847f6e",
+  "date": "2026-06-14T02:45:37.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "531744211486caa8f1996697fa3f5c4b45c72e16",
+  "date": "2026-06-14T02:46:00.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f20e6881c9ac801e951c3cbdd951d3aca2068e67",
+  "date": "2026-06-14T02:50:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "41d9e7035ceb9afabff47dbcc6dbbc77b0cd3db4",
+  "date": "2026-06-14T02:50:57.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "938dbaab3d0fa5dd253ffc06045c11ec290f8790",
+  "date": "2026-06-14T02:55:30.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5f3ad2b63c2ce5a6af7c2cff9c2b8218a028cfa7",
+  "date": "2026-06-14T02:55:57.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a093123f815b306b9aded03dbd3f32fa946d6177",
+  "date": "2026-06-14T02:56:20.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dbd1f0ece6c5642fea3ea024dc85fa51e67c095a",
+  "date": "2026-06-14T03:00:48.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f15381efbed1954094cabdb094c5dd2a3ec42f2e",
+  "date": "2026-06-14T03:01:13.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5e29b1a1f2e34ebb548a0aafba0cab3bc27a79e4",
+  "date": "2026-06-14T03:05:45.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5d2d98a45ad5bdb1632bcdfc224dba5da49018ed",
+  "date": "2026-06-14T03:06:13.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d1d8d148eaa236c54bdf0f3ac998ccb9927c3a69",
+  "date": "2026-06-14T03:10:40.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "922314388a69eb417e369d5e889d002419d51fe4",
+  "date": "2026-06-14T03:11:06.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "654229eac277e8a59bb81229554ffe6842537b26",
+  "date": "2026-06-14T03:15:34.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4b77df42f21b85124b9c339f7b605de5637e6ced",
+  "date": "2026-06-14T03:16:00.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0f514749c7c14e24d84bfd14c91d975600755b64",
+  "date": "2026-06-14T03:20:30.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0deea66a0cc8d87da3c6494481003e184bf9de75",
+  "date": "2026-06-14T03:20:58.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "3b5721e4768e3f46409283c5ddc72ceef6f249e1",
+  "date": "2026-06-14T03:21:25.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5876dfbba2c5b6555f1a3ab652400ecd082ab11d",
+  "date": "2026-06-14T03:25:37.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f7353b84708e94d99e12b2f9c118f59d74e9b47a",
+  "date": "2026-06-14T03:26:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2a7f30f826822127ca2b36e3cf1ea4aafab4843c",
+  "date": "2026-06-14T03:30:32.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "36002e5b316aeb4c3c74c5a247d2caf0f6aabbff",
+  "date": "2026-06-14T03:30:58.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c4349cd4d3ff18eecec72c0cd02011d810b986db",
+  "date": "2026-06-14T03:35:29.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5d6e6cfd5b7d0c733893b1ac2b731ea228a2374c",
+  "date": "2026-06-14T03:35:57.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8347d56c30a72db2a505fd8bb363699a3b5fb5dc",
+  "date": "2026-06-14T03:36:24.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2f5ac9d48e342c1bd7058b6fad43b1b7865958cd",
+  "date": "2026-06-14T03:40:46.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "99d742cd1581ac24ab5b154657ad422d228e4fcb",
+  "date": "2026-06-14T03:41:11.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "34d0f695a58ce155acb38093b5435e0a49bb104d",
+  "date": "2026-06-14T03:45:42.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a35c4547b557608a08a1450993788a05e9ba34cd",
+  "date": "2026-06-14T03:46:10.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "335118206f9447383ee0beab6252bff22cc4eb29",
+  "date": "2026-06-14T03:50:38.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "97de6349099a74c564af7100eb5ff4394e44b9e8",
+  "date": "2026-06-14T03:51:04.000Z",
+  "title": "Add files using upload-large-folder tool",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "73b481f3ecb59e4164c160f20f5e5d0d43178375",
+  "date": "2026-07-11T00:50:24.000Z",
+  "title": "Remove redundant evaluator-boundary prompt wording",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "89ee975bfa44afa263e5ba90ef08a545eec46b66",
+  "date": "2026-07-11T06:17:46.000Z",
+  "title": "Remove private evaluation details from task inputs",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "aa7f8ff2760bc6fe7b10b65a2b70f48a3702a327",
+  "date": "2026-08-01T09:20:04.000Z",
+  "title": "Update data: 4 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b6a27f8904869255dd2ac91dbf089ae1da8ef067",
+  "date": "2026-08-13T06:20:35.000Z",
+  "title": "Update data: 3 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "8ad13dc2bdbbfc2b4e05068984939586613bf16e",
+  "date": "2026-08-13T06:20:56.000Z",
+  "title": "Remove obsolete WGS evaluator truth from solve-time input",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c50d7c64baf984ff0510fade740b037a7372d710",
+  "date": "2026-08-21T06:17:35.000Z",
+  "title": "Update data: 2 units",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d1a62f2f202fb825f6d83c19df8173f06194c3ae",
+  "date": "2026-08-28T22:08:37.000Z",
+  "title": "Repair verified ALE batch-1 input and fixture packaging",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "0f525e1fbbc12bfa34202185a2287869ba8021f7",
+  "date": "2026-08-29T22:52:33.000Z",
+  "title": "Clarify ALE batch-2 input contracts and preserve original R sampling",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "789eaa95cf56d99b5ce5fd0f1cd10702047a6574",
+  "date": "2026-09-03T03:37:03.000Z",
+  "title": "Clarify ALE batch-4 formatting equivalence and HST QC contract",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "4af3c3cfb242900b44506c02b18e038aa4587505",
+  "date": "2026-09-19T17:15:45.000Z",
+  "title": "ALE v1.1 public batch 1",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "7cbd4f4764a4b779192bc0fdd3fe52535e41eafc",
+  "date": "2026-09-19T17:15:52.000Z",
+  "title": "ALE v1.1 public batch 2",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2f8622d553e40d4567907bdf233c9d523dfcab17",
+  "date": "2026-09-19T17:15:57.000Z",
+  "title": "ALE v1.1 public batch 3",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "565d352571f392af0934c92d9d9afc3b0de09b7c",
+  "date": "2026-09-19T17:16:03.000Z",
+  "title": "ALE v1.1 public batch 4",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c0a0cd2916c85e0162cfda5e51e8ac4aed66e577",
+  "date": "2026-09-19T17:16:08.000Z",
+  "title": "ALE v1.1 public batch 5",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "087b8ba646a8191368b53cd9b96a40e98948c2ef",
+  "date": "2026-09-19T17:16:13.000Z",
+  "title": "ALE v1.1 public batch 6",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e8a41b0a1e20cace0e4115352cce5d98db67f8e2",
+  "date": "2026-09-19T17:16:19.000Z",
+  "title": "ALE v1.1 public batch 7",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2c59cf7e414c66999bfe84bb7d8ce6a31ae1d704",
+  "date": "2026-09-19T17:16:25.000Z",
+  "title": "ALE v1.1 public batch 8",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1a3d04ae7ecd7ee9632325385626c7dfd3006814",
+  "date": "2026-09-19T17:16:31.000Z",
+  "title": "ALE v1.1 public batch 9",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5cec87a582ef2d66fd5c2b77528027589c6bd862",
+  "date": "2026-09-19T17:16:35.000Z",
+  "title": "ALE v1.1 public batch 10",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "03592b12291035bec270f9cd8069a718446a7519",
+  "date": "2026-09-19T17:16:40.000Z",
+  "title": "ALE v1.1 public batch 11",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dac69465113255a1c1389544770159fc6be90d13",
+  "date": "2026-09-19T17:16:46.000Z",
+  "title": "ALE v1.1 public batch 12",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f40a4e0091f91202089b65da99b0465a63735130",
+  "date": "2026-09-19T17:16:51.000Z",
+  "title": "ALE v1.1 public batch 13",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "dd98687fb3a5c08430bcdead536064eb78c6c3bf",
+  "date": "2026-09-19T17:16:58.000Z",
+  "title": "ALE v1.1 public batch 14",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1b544dbcc7fe1087096805e273328382f6494cd1",
+  "date": "2026-09-19T17:17:04.000Z",
+  "title": "ALE v1.1 public batch 15",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "1ad18f9204f2c68fa3da65c2e589a65d09c62627",
+  "date": "2026-09-19T17:17:12.000Z",
+  "title": "ALE v1.1 public batch 16",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "a6aee4f664353dbd437b99156774b687a8c1f5f4",
+  "date": "2026-09-19T17:17:17.000Z",
+  "title": "ALE v1.1 public batch 17",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2d2ff60fd84176db18784b149d0c78d608da0349",
+  "date": "2026-09-19T17:17:23.000Z",
+  "title": "ALE v1.1 public batch 18",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "28a9aaf22524aee3d717ab95d58a28963f4e713b",
+  "date": "2026-09-19T17:17:29.000Z",
+  "title": "ALE v1.1 public batch 19",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "f0fb7814d50d4098048c944a5748b48777ce75fb",
+  "date": "2026-09-19T17:17:35.000Z",
+  "title": "ALE v1.1 public batch 20",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "aac8f72b300ef1115d91473e2eedc4537ad7e9f4",
+  "date": "2026-09-19T17:17:41.000Z",
+  "title": "ALE v1.1 public batch 21",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "15d40900849969d194ce81ef07199bb79c3dd240",
+  "date": "2026-09-19T17:17:47.000Z",
+  "title": "ALE v1.1 public batch 22",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b3531dbc3d786d16da8973f11b1d78c13d19330c",
+  "date": "2026-09-19T17:17:52.000Z",
+  "title": "ALE v1.1 public batch 23",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "73ef298a7d048a87d18822fccf10c7e4b038b889",
+  "date": "2026-09-19T17:17:57.000Z",
+  "title": "ALE v1.1 public batch 24",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "bb5beca190ac85045425ccbfa3763d50d8474f5d",
+  "date": "2026-09-19T17:18:03.000Z",
+  "title": "ALE v1.1 public batch 25",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "67e7da3ef86442f6544a325e7f2f47bdbe3bb50c",
+  "date": "2026-09-19T17:18:09.000Z",
+  "title": "ALE v1.1 public batch 26",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "44a8047582c3be781504333dfaeb2feecac931d4",
+  "date": "2026-09-19T17:18:38.000Z",
+  "title": "ALE v1.1 public batch 27",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ed247c035db5123f8d1909f31829cd805498a3c6",
+  "date": "2026-09-19T17:18:42.000Z",
+  "title": "ALE v1.1 public batch 28",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c4a45bd5baa73cc2c975ba579c3b229007b21daf",
+  "date": "2026-09-19T17:18:45.000Z",
+  "title": "ALE v1.1 public batch 29",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "c4a8167ce0800bb7066a391110f5e6fce2feb691",
+  "date": "2026-09-19T17:18:47.000Z",
+  "title": "ALE v1.1 public batch 30",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "5cd3dd4182f9da61e6be0a38818e4f9b95d00109",
+  "date": "2026-09-19T17:18:49.000Z",
+  "title": "ALE v1.1 public batch 31",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "740033f3aa47a8b083595c0d0b1f729885ca22c4",
+  "date": "2026-09-19T17:18:51.000Z",
+  "title": "ALE v1.1 public batch 32",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "b52addcbf9968e10a86ab064f4ab731c473a1f1c",
+  "date": "2026-09-19T17:18:53.000Z",
+  "title": "ALE v1.1 public batch 33",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "2b287f0b9e38fd089e3ba37959f8dbc3636adc1e",
+  "date": "2026-09-19T17:18:55.000Z",
+  "title": "ALE v1.1 public batch 34",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "366ce767bb813ad2783e124920360ca626a82323",
+  "date": "2026-09-19T17:18:58.000Z",
+  "title": "ALE v1.1 public batch 35",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d85462dfe5d167e2a771b2d4705dd93176f6c865",
+  "date": "2026-09-19T17:18:59.000Z",
+  "title": "ALE v1.1 public batch 36",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "29164c9caf16918fafd411f8df708ee4f3ab3b05",
+  "date": "2026-09-19T17:19:02.000Z",
+  "title": "ALE v1.1 public batch 37",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d8fd3ab5f8fb2e815668f8d6db0728f9e84943eb",
+  "date": "2026-09-19T17:19:04.000Z",
+  "title": "ALE v1.1 public batch 38",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6d6fc32a10def173ab97d632534911abd65e844c",
+  "date": "2026-09-19T17:19:06.000Z",
+  "title": "ALE v1.1 public batch 39",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "6bf275f9303efed9a7754a671705f67c56e3e2e2",
+  "date": "2026-09-19T17:19:10.000Z",
+  "title": "ALE v1.1 public batch 40",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d93bb510e472dcaa406f09fc800797268567ca5c",
+  "date": "2026-09-19T17:46:02.000Z",
+  "title": "Document ALE v1.1 distribution and restore instructions",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "ce07791161f8536eeaebccd21fb617c123b954b0",
+  "date": "2026-10-08T06:54:58.000Z",
+  "title": "ALE v1.1 Oct8 OSS public selected151 candidate",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "311649a913b87f3060aaf1a401f6a492fe0505ec",
+  "date": "2026-10-08T06:55:01.000Z",
+  "title": "ALE v1.1 Oct8 OSS public selected151 candidate",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "d25238a616965084c0f64317d9b21229980a4263",
+  "date": "2026-10-08T06:55:08.000Z",
+  "title": "ALE v1.1 Oct8 OSS public selected151 candidate",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "bae6244b87da74b212748993863b3ca4f5ba84ad",
+  "date": "2026-10-14T08:38:44.000Z",
+  "title": "Release ALE v1.1 data",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ },
+ {
+  "commit": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf",
+  "date": "2026-10-22T06:50:32.000Z",
+  "title": "Prepare ALE v1.1 122-task synchronized assets",
+  "oids": {
+   "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+   "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+   "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+  }
+ }
+]

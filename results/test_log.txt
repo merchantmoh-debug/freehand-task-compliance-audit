@@ -1,0 +1,12 @@
+test_all_frozen_cases (test_reproduce.AuditTests.test_all_frozen_cases) ... ok
+test_contract_override_is_real (test_reproduce.AuditTests.test_contract_override_is_real) ... ok
+test_not_real_observations (test_reproduce.AuditTests.test_not_real_observations) ... ok
+test_same_csv_different_observation (test_reproduce.AuditTests.test_same_csv_different_observation) ... ok
+test_synthetic_months (test_reproduce.AuditTests.test_synthetic_months) ... ok
+test_upstream_bytes (test_reproduce.AuditTests.test_upstream_bytes) ... ok
+test_conditional_arithmetic (test_sensitivity.SensitivityTests.test_conditional_arithmetic) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.123s
+
+OK

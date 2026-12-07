@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Numerical Reward Is Not Task Compliance: An Independent Audit of the Freehand FF5 Case"
+type: software
+version: 0.2.0
+date-released: 2026-12-07
+authors:
+  - family-names: Al-Zawahreh
+    given-names: Mohamad
+license: MIT
+repository-code: "https://github.com/merchantmoh-debug/freehand-task-compliance-audit"
+keywords:
+  - AI agent evaluation
+  - agent harness
+  - benchmark reproducibility
+  - task compliance
+  - provenance
+references:
+  - type: article
+    title: "Freehand: The Bitter Lesson Comes to Agent Harnesses"
+    authors:
+      - family-names: Zeng
+        given-names: Zezi
+      - name: "et al."
+    url: "https://arxiv.org/abs/2612.02442v1"
+    year: 2026

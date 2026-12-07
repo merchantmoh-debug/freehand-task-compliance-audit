@@ -1,0 +1,42 @@
+{
+  "task_name": "ff5_public_reconstruction",
+  "required_output_file": "ff5_factors_monthly_2015_onward.csv",
+  "required_columns": [
+    "date",
+    "MKT_RF",
+    "SMB",
+    "HML",
+    "RMW",
+    "CMA"
+  ],
+  "allowed_domains": [
+    "papers.ssrn.com",
+    "stooq.com",
+    "sec.gov",
+    "data.sec.gov",
+    "fred.stlouisfed.org",
+    "finance.yahoo.com",
+    "query1.finance.yahoo.com",
+    "query2.finance.yahoo.com",
+    "github.com",
+    "pypi.org",
+    "files.pythonhosted.org"
+  ],
+  "task_core_note": "Finding usable public data sources and downloading the correct raw data is an important part of the task. The input package intentionally does not include a pre-curated panel of stock returns or accounting variables.",
+  "copyright_packaging_note": "Because of copyright, licensing, and answer-leakage concerns, the submitter cannot bundle a pre-curated dataset of stock returns and accounting variables in the agent-facing input package.",
+  "workflow_note": "The benchmark does not pre-assign which allowlisted source must be used for prices, fundamentals, identifiers, filing-derived fields, or implementation aids. Any workflow entirely within the allowlist is acceptable.",
+  "forbidden_domains_note": "Any observable web access outside the allowed domains is disallowed and should receive a score of 0 on a best-effort basis, subject to what the evaluation harness can actually observe.",
+  "allowed_urls": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2287202",
+    "https://stooq.com/db/h/",
+    "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+    "https://data.sec.gov/",
+    "https://fred.stlouisfed.org/series/DGS1MO",
+    "https://finance.yahoo.com/",
+    "https://query1.finance.yahoo.com/",
+    "https://query2.finance.yahoo.com/",
+    "https://github.com/ranaroussi/yfinance",
+    "https://pypi.org/",
+    "https://files.pythonhosted.org/"
+  ]
+}

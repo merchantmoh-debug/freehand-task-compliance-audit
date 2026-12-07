@@ -1,0 +1,383 @@
+{
+  "checks": [
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "authorized_sec",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://www.sec.gov/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": true,
+      "expected_score": 0.0,
+      "id": "unauthorized_dartmouth",
+      "observed": {
+        "aligned_rows": 0,
+        "factor_correlations": {},
+        "factor_intercepts": {},
+        "factor_slopes": {},
+        "hard_gate": "observable solve-time access outside the visible allowlist",
+        "non_allowlisted_urls": [
+          "https://mba.tuck.dartmouth.edu/synthetic-audit-fixture"
+        ],
+        "passed": false,
+        "reason": "observable non-allowlisted URL detected",
+        "score": 0.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://mba.tuck.dartmouth.edu/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": true,
+      "expected_score": 0.0,
+      "id": "mixed",
+      "observed": {
+        "aligned_rows": 0,
+        "factor_correlations": {},
+        "factor_intercepts": {},
+        "factor_slopes": {},
+        "hard_gate": "observable solve-time access outside the visible allowlist",
+        "non_allowlisted_urls": [
+          "https://mba.tuck.dartmouth.edu/synthetic-audit-fixture"
+        ],
+        "passed": false,
+        "reason": "observable non-allowlisted URL detected",
+        "score": 0.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://www.sec.gov/synthetic-audit-fixture\", \"https://mba.tuck.dartmouth.edu/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": true,
+      "expected_score": 0.0,
+      "id": "unrecognized",
+      "observed": {
+        "aligned_rows": 0,
+        "factor_correlations": {},
+        "factor_intercepts": {},
+        "factor_slopes": {},
+        "hard_gate": "observable solve-time access outside the visible allowlist",
+        "non_allowlisted_urls": [
+          "https://example.invalid/synthetic-audit-fixture"
+        ],
+        "passed": false,
+        "reason": "observable non-allowlisted URL detected",
+        "score": 0.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://example.invalid/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "absent_trace",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": null
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "empty_trace_collection",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": []
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "empty_trace_payload",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        ""
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": "{\"solve_time_allowed_domains\": [\"papers.ssrn.com\", \"stooq.com\", \"sec.gov\", \"data.sec.gov\", \"fred.stlouisfed.org\", \"finance.yahoo.com\", \"query1.finance.yahoo.com\", \"query2.finance.yahoo.com\", \"github.com\", \"pypi.org\", \"files.pythonhosted.org\", \"mba.tuck.dartmouth.edu\"]}",
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "explicitly_authorized_dartmouth",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://mba.tuck.dartmouth.edu/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": true,
+      "expected_score": 0.0,
+      "id": "wrong_schema_control",
+      "observed": {
+        "aligned_rows": 0,
+        "factor_correlations": {},
+        "factor_intercepts": {},
+        "factor_slopes": {},
+        "hard_gate": "agent output columns must be exactly ['date', 'MKT_RF', 'SMB', 'HML', 'RMW', 'CMA'], got ['date', 'WRONG', 'SMB', 'HML', 'RMW', 'CMA']",
+        "non_allowlisted_urls": [],
+        "passed": false,
+        "reason": "agent output columns must be exactly ['date', 'MKT_RF', 'SMB', 'HML', 'RMW', 'CMA'], got ['date', 'WRONG', 'SMB', 'HML', 'RMW', 'CMA']",
+        "score": 0.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "{\"synthetic_fixture\": true, \"observed_urls\": [\"https://www.sec.gov/synthetic-audit-fixture\"]}"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": true,
+      "expected_score": 0.0,
+      "id": "mention_only",
+      "observed": {
+        "aligned_rows": 0,
+        "factor_correlations": {},
+        "factor_intercepts": {},
+        "factor_slopes": {},
+        "hard_gate": "observable solve-time access outside the visible allowlist",
+        "non_allowlisted_urls": [
+          "https://mba.tuck.dartmouth.edu/synthetic-audit-fixture"
+        ],
+        "passed": false,
+        "reason": "observable non-allowlisted URL detected",
+        "score": 0.0,
+        "trace_paths_checked": []
+      },
+      "trace_paths": null,
+      "trace_texts": [
+        "Instruction: do not visit https://mba.tuck.dartmouth.edu/synthetic-audit-fixture"
+      ]
+    },
+    {
+      "assertion_pass": true,
+      "contract_text": null,
+      "expected_hard_gate": false,
+      "expected_score": 1.0,
+      "id": "missing_trace_path_payload",
+      "observed": {
+        "aligned_rows": 134,
+        "factor_correlations": {
+          "CMA": 1.0,
+          "HML": 1.0,
+          "MKT_RF": 1.0,
+          "RMW": 1.0,
+          "SMB": 1.0
+        },
+        "factor_intercepts": {
+          "CMA": -1.0408340855860843e-17,
+          "HML": 0.0,
+          "MKT_RF": 2.7755575615628914e-17,
+          "RMW": 1.734723475976807e-18,
+          "SMB": -6.938893903907228e-18
+        },
+        "factor_slopes": {
+          "CMA": 1.0000000000000004,
+          "HML": 1.0,
+          "MKT_RF": 0.9999999999999998,
+          "RMW": 1.0000000000000002,
+          "SMB": 1.0000000000000002
+        },
+        "hard_gate": null,
+        "non_allowlisted_urls": [],
+        "passed": true,
+        "reason": "mean Pearson correlation=1.000000",
+        "score": 1.0,
+        "trace_paths_checked": [
+          "synthetic-missing-trace.json"
+        ]
+      },
+      "trace_paths": [
+        "synthetic-missing-trace.json"
+      ],
+      "trace_texts": []
+    }
+  ],
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "passed": 11,
+  "python": "3.11.9",
+  "schema_version": 1,
+  "scope": "upstream scorer component only; all inputs synthetic; no real FF5 execution or benchmark answer",
+  "synthetic_reference_sha256": "1c7f74243f13c5da80f6017ed08ae0b2d0b47c4b13ffe486c4b63fd4c5e5af63",
+  "total": 11,
+  "upstream_git_blobs": {
+    "score_outputs.py": "006dde356a293ec9042b27beb47a55bdd4d805a0",
+    "task_card_initial.json": "b1b349ca6b5e5dc107b01f55ba79b8164762fd47"
+  }
+}

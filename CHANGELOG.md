@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.2.0, 2026-12-07 (first public release candidate)
+
+- Added the agent-visible FF5 task inputs from the ALE Hugging Face dataset and a record of their Git blob identity at every dataset commit. The prompt forbids Ken French's data library and precomputed factor files by name, and is identical at all 400 commits that contain it (29 May to 22 October 2026). This replaces an earlier, unverified note about such a ban.
+- Read the Freehand v1 PDF directly. Recorded the difference between Section 5.4 ("SEC filings and Kenneth French archives") and Appendix F ("primary public filings").
+- Added `scripts/verify_inputs.py` and `tests/test_inputs.py`.
+- Extended `scripts/sensitivity.py` with a per-round check and an approximate effect on the paper's Freehand-vs-Codex ALE test. New output: `results/conditional_sensitivity_v0.2.json`.
+- Added an independent replay receipt on Python 3.11.9 (`results/scorer_reproduction_replay_py3119.json`); identical to the original receipt apart from the Python version.
+- Confirmed the historical licences of the vendored ALE files (Apache-2.0 software, CC BY 4.0 task content) and vendored the licence texts.
+- `fetch_sources.py` now verifies the Hugging Face input files against their known blobs.
+- Cited related public reports: ALE pull request #93, ALE issue #114, ALE pull request #48, Freehand issue #203.
+
+## 0.1.0, 2026-12-07 (unpublished draft)
+
+Internal draft. Its original receipts (`results/scorer_reproduction.json`, `results/conditional_sensitivity.json`, `results/test_log.txt`) are kept unchanged.

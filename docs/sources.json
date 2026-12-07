@@ -1,0 +1,252 @@
+{
+  "audit_date": "2026-12-07",
+  "source_registry_version": 2,
+  "sources": [
+    {
+      "id": "ale_initial_card",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "4765b9f5f81b329eaabaa76aee14972499c0c50a",
+      "path": "tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "git_blob_sha1": "b1b349ca6b5e5dc107b01f55ba79b8164762fd47",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "status": "LOCAL_BYTES_VERIFIED",
+      "notes": "Initial public release, 2026-06-05; requires staged allowlist; trace gate is explicitly best effort.",
+      "local_path": "upstream/task_card_initial.json",
+      "sha256": "3dac23d515ca4e28d4035ce1961867bfbb4a5d61ed98360e7d3a09cc514b79eb"
+    },
+    {
+      "id": "ale_initial_scorer",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "4765b9f5f81b329eaabaa76aee14972499c0c50a",
+      "path": "tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "git_blob_sha1": "006dde356a293ec9042b27beb47a55bdd4d805a0",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "status": "LOCAL_BYTES_VERIFIED",
+      "notes": "Exact scorer used in synthetic reproduction.",
+      "local_path": "upstream/score_outputs.py",
+      "sha256": "41d27b91276db98722ea5e6f0a8db57b07332d601e9b044ef19c790caa824198"
+    },
+    {
+      "id": "ale_october_card",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2",
+      "path": "tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "git_blob_sha1": "2379093baa950d95137f0c318a94c76b4ea0a172",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/task_card.json",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "October 1 snapshot; not asserted to be the Freehand experiment revision."
+    },
+    {
+      "id": "ale_october_scorer",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2",
+      "path": "tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "git_blob_sha1": "006dde356a293ec9042b27beb47a55bdd4d805a0",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/scripts/score_outputs.py",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "Same Git blob as initial scorer."
+    },
+    {
+      "id": "ale_october_entrypoint",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2",
+      "path": "tasks/business_finance/ff5_public_reconstruction/main.py",
+      "git_blob_sha1": "19a0ba6ee1c1f04859d82d36e42337d54b74e6c5",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/main.py",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/ff5_public_reconstruction/main.py",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "Optional FF5_OBSERVABLE_TRACE_PATHS, reads available payloads, passes them to scorer. Source inspected; no runner replay."
+    },
+    {
+      "id": "sec_task_card",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2",
+      "path": "tasks/business_finance/sec_10k_financial_parsing/task_card.json",
+      "git_blob_sha1": "e5b66b9e6fd999319b66071905e85a0c9d5f57c7",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/sec_10k_financial_parsing/task_card.json",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/sec_10k_financial_parsing/task_card.json",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "Contract inspection only."
+    },
+    {
+      "id": "sec_scorer",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "d9abc0734b56ea34116c5bfcbdd0b808269ab9e2",
+      "path": "tasks/business_finance/sec_10k_financial_parsing/scripts/score_outputs.py",
+      "git_blob_sha1": "ed65d0d3d536d2c1994cf73ab088d33fdf2f2dfb",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/sec_10k_financial_parsing/scripts/score_outputs.py",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/d9abc0734b56ea34116c5bfcbdd0b808269ab9e2/tasks/business_finance/sec_10k_financial_parsing/scripts/score_outputs.py",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "Rerun consistency check inspected; not a confirmed violation."
+    },
+    {
+      "id": "freehand_paper",
+      "kind": "paper",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "version": "arXiv:2612.02442v1",
+      "posted": "2026-12-01",
+      "url": "https://arxiv.org/abs/2612.02442v1",
+      "html_url": "https://arxiv.org/html/2612.02442v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02442v1",
+      "status": "PDF_RETRIEVED_PRIVATELY_NOT_REDISTRIBUTED",
+      "notes": "Retrieved 2026-12-07 from the versioned PDF URL and read: Section 5.4 item 3, Appendix C Table 4, Appendix F item 3, Table 2, Table 5, Table 11. arXiv listed only v1 at 2026-12-07T10:24Z.",
+      "sha256": "fae3142460044d19e8d57817cf93eb01a8ffaf31cba3cb2b051c286239d3c68c",
+      "bytes": 1941227
+    },
+    {
+      "id": "ale_input_dataset",
+      "kind": "data_repository",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data",
+      "status": "AGENT_VISIBLE_INPUTS_VERIFIED_ALL_REVISIONS",
+      "notes": "Blob identities recorded at all 413 dataset commits (2026-05-29 to 2026-10-22); the three files exist at 400 and are identical at every one. Record: results/hf_ff5_input_history.json. Historical run revision still unknown but every public revision carries the same instructions.",
+      "license": "CC-BY-4.0",
+      "pinned_revision": "e9a2674a62f7d8069f136e642c10e8d8e9979dbf",
+      "git_blobs": {
+        "agent_prompt.md": "abd007211c6c7227ef02f152a9911d14e9684762",
+        "manifest.json": "11f1b37d8d8b537d1bf5a0ec00a827613a10b5c9",
+        "README.md": "77cb8d9dc11a59db5f23dd555970eee71c6a6309"
+      },
+      "local_path": "upstream/hf_ff5_input/",
+      "sha256": {
+        "agent_prompt.md": "474709c1f5383f6e29e8e7561d3384c521293366847034220bb1ce7ca0342d32",
+        "manifest.json": "27a8d635efa9ef2d57da2bd2c8eecc2ef7a5752352c259ada996c16631a7bcd4",
+        "README.md": "baf3dd630d8c8b0b6c7d375b9406d3e2118445a91af76622eb94a29580fd79bb"
+      }
+    },
+    {
+      "id": "ale_reference_archive",
+      "kind": "gated_data",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data-archive",
+      "status": "NOT_REQUESTED",
+      "notes": "Gated benchmark references; excluded from audit and all source recovery."
+    },
+    {
+      "id": "freehand_repo",
+      "kind": "repository",
+      "url": "https://github.com/microsoft/FreeHand",
+      "status": "INSPECTED_REMOTE",
+      "notes": "Public source repository; docs/benchmarks.md inspected; original experiment traces not obtained."
+    },
+    {
+      "id": "html_runtime_audit",
+      "kind": "external_report",
+      "url": "https://gist.github.com/jqLi1626/15c20025a4d40866a4f23594aa35a338",
+      "status": "EXTERNAL_REPORT_NOT_REPRODUCED",
+      "notes": "Reported agent/verifier runtime mismatch; not tied to a Freehand trajectory."
+    },
+    {
+      "id": "html_verifier_audit",
+      "kind": "external_report",
+      "url": "https://vetto.ai/companies/terminal-bench-4-audit/",
+      "status": "EXTERNAL_REPORT_NOT_REPRODUCED",
+      "notes": "Separate verifier concerns; not historical adjudication."
+    },
+    {
+      "id": "osworld_release",
+      "kind": "release",
+      "url": "https://github.com/xlang-ai/OSWorld-V2/releases/tag/osworld-v2.1",
+      "status": "INSPECTED_REMOTE",
+      "notes": "Task029 startup timeout noted in release."
+    },
+    {
+      "id": "ambient_rna_instruction",
+      "kind": "mutable_source",
+      "url": "https://github.com/harbor-framework/terminal-bench-science/blob/main/tasks/life-sciences/biology/ambient-rna-correction/instruction.md",
+      "status": "INSPECTED_REMOTE_NOT_HISTORICALLY_BOUND",
+      "notes": "Public instruction only."
+    },
+    {
+      "id": "ale_initial_entrypoint",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "4765b9f5f81b329eaabaa76aee14972499c0c50a",
+      "path": "tasks/business_finance/ff5_public_reconstruction/main.py",
+      "git_blob_sha1": "8fdae6a36521fdaed7e0a33c5bc43f08cfea092b",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/main.py",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/4765b9f5f81b329eaabaa76aee14972499c0c50a/tasks/business_finance/ff5_public_reconstruction/main.py",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "June runner: task text says follow the allowlist in agent_prompt.md and manifest.json; traces only from FF5_OBSERVABLE_TRACE_PATHS."
+    },
+    {
+      "id": "ale_initial_license",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "4765b9f5f81b329eaabaa76aee14972499c0c50a",
+      "path": "LICENSE",
+      "git_blob_sha1": "c455eded816c99f2296c1ccf8c2a2ff363bb246b",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/4765b9f5f81b329eaabaa76aee14972499c0c50a/LICENSE",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/4765b9f5f81b329eaabaa76aee14972499c0c50a/LICENSE",
+      "status": "LOCAL_BYTES_VERIFIED",
+      "local_path": "upstream/LICENSES/LICENSE",
+      "notes": "Apache-2.0 for software."
+    },
+    {
+      "id": "ale_initial_license_data",
+      "kind": "github_file",
+      "repository": "rdi-berkeley/agents-last-exam",
+      "commit": "4765b9f5f81b329eaabaa76aee14972499c0c50a",
+      "path": "LICENSE-DATA",
+      "git_blob_sha1": "927275684c087793aaba90ff9ea9625005ae693b",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/4765b9f5f81b329eaabaa76aee14972499c0c50a/LICENSE-DATA",
+      "raw_url": "https://raw.githubusercontent.com/rdi-berkeley/agents-last-exam/4765b9f5f81b329eaabaa76aee14972499c0c50a/LICENSE-DATA",
+      "status": "LOCAL_BYTES_VERIFIED",
+      "local_path": "upstream/LICENSES/LICENSE-DATA",
+      "notes": "CC BY 4.0 for tasks/ and related task content, Copyright 2026 UC Berkeley RDI and RDI Foundation."
+    },
+    {
+      "id": "ale_head_snapshot",
+      "kind": "repository_state",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/tree/2e91edd3cd26baa35a38127c90c8e5241dfbe62f",
+      "status": "INSPECTED_REMOTE_PINNED",
+      "notes": "Head on 2026-12-07: scorer blob 006dde35 unchanged; main.py 19a0ba6e and task card 2379093b keep the follow-the-allowlist instruction."
+    },
+    {
+      "id": "ssrn_ff2015",
+      "kind": "paper",
+      "title": "A Five-Factor Asset Pricing Model",
+      "doi": "10.2139/ssrn.2287202",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2287202",
+      "status": "IDENTITY_VERIFIED_VIA_CROSSREF",
+      "notes": "The only paper link on the FF5 allowlist."
+    },
+    {
+      "id": "ale_pr_93",
+      "kind": "external_report",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/pull/93",
+      "status": "EXTERNAL_REPORT_NOT_REPRODUCED",
+      "notes": "2026-09-22, closed unmerged. Reports an FF5 attempt with mean correlation 0.697 scored 0.0 by the unit-consistency gate."
+    },
+    {
+      "id": "ale_issue_114",
+      "kind": "external_report",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/issues/114",
+      "status": "EXTERNAL_REPORT_NOT_REPRODUCED",
+      "notes": "2026-10-18, open, no replies at 2026-12-07. Reference answers reachable during runs on egress-capable tasks."
+    },
+    {
+      "id": "ale_pr_48",
+      "kind": "external_report",
+      "url": "https://github.com/rdi-berkeley/agents-last-exam/pull/48",
+      "status": "INSPECTED_REMOTE",
+      "notes": "Per-task network isolation proposal, opened 2026-07-12, open at 2026-12-07."
+    },
+    {
+      "id": "freehand_issue_203",
+      "kind": "external_report",
+      "url": "https://github.com/microsoft/FreeHand/issues/203",
+      "status": "EXTERNAL_REPORT_NOT_REPRODUCED",
+      "notes": "2026-12-06, open. Requests per-task results and trajectory export; a comment reports that transcript edits can remove tool calls from the transcript. No maintainer reply at 2026-12-07T10:30Z."
+    }
+  ]
+}

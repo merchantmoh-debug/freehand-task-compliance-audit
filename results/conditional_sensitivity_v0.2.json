@@ -1,0 +1,60 @@
+{
+  "classification": "CONDITIONAL_NOT_ACTUAL_RESCORE",
+  "assumptions": [
+    "FF5 mean belongs to same Astra ALE setting",
+    "all three FF5 runs rescored to zero",
+    "105 equally weighted tasks",
+    "other scores unchanged",
+    "published rounded scores used"
+  ],
+  "input": {
+    "tasks": 105,
+    "disputed_mean": "0.96",
+    "freehand_percent": "67.5",
+    "codex_percent": "63.6",
+    "pi_percent": "66.5"
+  },
+  "output": {
+    "drop_pp": "0.914285714",
+    "corrected_freehand_percent": "66.585714286",
+    "corrected_gap_codex_pp": "2.985714286",
+    "corrected_gap_pi_pp": "0.085714286",
+    "percent_of_original_codex_gap_removed": "23.443223443"
+  },
+  "per_round_check": {
+    "source": "Freehand v1 Table 5 per-round scores",
+    "means": {
+      "freehand": "67.466666667",
+      "codex": "63.566666667",
+      "pi": "66.500000000"
+    },
+    "corrected_gap_codex_pp": "2.985714286",
+    "corrected_gap_pi_pp": "0.052380952",
+    "note": "Per-round inputs are rounded to 0.1 pp, so a corrected Pi gap this small cannot be signed from published numbers."
+  },
+  "approximate_significance": {
+    "classification": "APPROXIMATION_NOT_A_RECOMPUTED_TEST",
+    "source": "Freehand v1 Table 11, ALE GPT-6-astra, Freehand vs Codex",
+    "reported": {
+      "delta_pp": 3.9,
+      "ci_low": -0.0,
+      "ci_high": 8.2,
+      "p": 0.045
+    },
+    "method": "Treat the paired comparison as a mean of 105 task-level differences with a normal approximation. Recover the standard error from the reported p-value and, separately, from the reported 95% interval; replace the FF5 difference of +96 pp with 0 and recompute the mean and standard error.",
+    "corrected_delta_pp": 2.985714,
+    "variants": {
+      "se_from_reported_p": {
+        "reported_se_pp": 1.945472,
+        "rescored_se_pp": 1.732467,
+        "approx_p_after_rescore": 0.0848
+      },
+      "se_from_reported_ci": {
+        "reported_se_pp": 2.091875,
+        "rescored_se_pp": 1.895394,
+        "approx_p_after_rescore": 0.1152
+      }
+    },
+    "limits": "The paper used task-level sign-flip permutation and a two-level cluster bootstrap. Rounding of the reported delta, p-value and interval also affects these numbers. An exact answer needs the per-task, per-round records."
+  }
+}

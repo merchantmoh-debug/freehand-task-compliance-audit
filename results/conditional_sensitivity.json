@@ -1,0 +1,24 @@
+{
+  "classification": "CONDITIONAL_NOT_ACTUAL_RESCORE",
+  "assumptions": [
+    "FF5 mean belongs to same Astra ALE setting",
+    "all three FF5 runs rescored to zero",
+    "105 equally weighted tasks",
+    "other scores unchanged",
+    "published rounded scores used"
+  ],
+  "input": {
+    "tasks": 105,
+    "disputed_mean": "0.96",
+    "freehand_percent": "67.5",
+    "codex_percent": "63.6",
+    "pi_percent": "66.5"
+  },
+  "output": {
+    "drop_pp": "0.914285714",
+    "corrected_freehand_percent": "66.585714286",
+    "corrected_gap_codex_pp": "2.985714286",
+    "corrected_gap_pi_pp": "0.085714286",
+    "percent_of_original_codex_gap_removed": "23.443223443"
+  }
+}
