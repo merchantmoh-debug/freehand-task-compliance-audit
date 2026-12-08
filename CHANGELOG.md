@@ -7,6 +7,7 @@
 - Superseded the earlier normal-approximation p-values with a proved conditional sign-flip relationship and exact finite tests. The conditional mean reduction is unchanged; no original run was rescored.
 - Clarified independent source and content-provenance enforcement in the proposed follow-up.
 - Preserved v0.2.0 and its Zenodo archive; the new version requires a separate release and archive.
+- Recorded the Freehand authors' response of 7 December 2026 in `README.md`, the report header and the claim ledger (C09 status, new C17). Rebuilt `MANIFEST.sha256`, which no longer matched the README after that update.
 
 ## 0.2.1, 2026-12-07 (metadata only)
 

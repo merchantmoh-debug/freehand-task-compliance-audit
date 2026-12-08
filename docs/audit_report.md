@@ -4,6 +4,8 @@
 
 Mohamad Al-Zawahreh · v0.3.0 review candidate · 2026-12-07
 
+**Update, 7 December 2026.** The Freehand authors have stated that the Section 5.4 reference to Kenneth French archives was a drafting error and report that an internal audit of all three FF5 traces found no access to non-allowlisted sources. That audit has not been independently verified. The scorer limitation reproduced below is unaffected. See the update in `README.md`; the analysis below is unchanged.
+
 ### Abstract
 
 Freehand v1 (arXiv:2612.02442v1) reports a mean score of 0.96 over three attempts at the Agents' Last Exam (ALE) task `ff5_public_reconstruction`, attributing success in part to Kenneth French archives. The preserved agent-visible prompt prohibits Ken French's data library and precomputed factor data. A recorded history of 400 public data revisions containing the prompt shows identical file identities. Replaying the unmodified task scorer on fabricated data gives the same perfect CSV 1.00 without a trace and 0.00 with a disallowed Dartmouth URL in a trace. The score therefore does not independently establish compliance with the source restrictions. The exact original run instructions, effective policy and access records have not been obtained. If all three Freehand FF5 scores were set to zero while all other scores remained fixed, the published Astra ALE mean would fall by approximately 0.91 percentage points, removing about 23% of the reported advantage over Codex. The exact effect on the paper's significance test requires the original paired records. We derive a conditional sign-flip bound and specify the evidence needed to settle the historical question.
