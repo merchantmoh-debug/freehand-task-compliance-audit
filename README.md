@@ -4,6 +4,12 @@ An independent audit of the FF5 case in Microsoft Research's *Freehand: The Bitt
 
 **Mohamad Al-Zawahreh · 7 December 2026 · v0.3.0 review candidate.** The archived [v0.2.0 release](https://github.com/merchantmoh-debug/freehand-task-compliance-audit/releases/tag/v0.2.0) has DOI [10.5281/zenodo.24930648](https://doi.org/10.5281/zenodo.24930648). The Zenodo concept DOI is [10.5281/zenodo.24930647](https://doi.org/10.5281/zenodo.24930647). This branch contains subsequent review corrections; it is not yet a new archived release.
 
+## Update — 7 December 2026: Authors' response
+
+The Freehand authors acknowledged that the reference to Kenneth French archives in Section 5.4 was a drafting error and committed to correcting it in the next preprint revision. They report an internal audit of all three FF5 execution traces (262 bash calls), with no unauthorized source access or use of precomputed factor data. They also confirmed that `FF5_OBSERVABLE_TRACE_PATHS` was not set during official automated scoring. The reported scores remain unchanged according to the authors.
+
+The underlying traces have not been made available to this audit, so source compliance remains author-reported rather than independently verified. This update does not allege a source violation or establish a need to revise the reported scores. The reproduced evaluator limitation remains unaffected: numerical reward alone does not establish source compliance. The historical findings and conditional sensitivity analysis below are retained for transparency, not as a claim that the conditional score adjustments are warranted.
+
 ## Finding
 
 [Section 5.4 of Freehand v1](https://arxiv.org/html/2612.02442v1#S5.SS4) reports a mean score of 0.96 across three attempts at Agents' Last Exam's financial factor reconstruction task, against 0.00 for Codex. It attributes the result in part to Kenneth French archives. The [agent-visible task instructions](upstream/hf_ff5_input/agent_prompt.md) expressly prohibit Ken French's data library and precomputed Fama-French factor data. Finding permitted raw data is part of the task.
